@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:58:11.897755-05:00",
+  "updated_at": "2026-12-05T22:09:50.566379-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -11,24 +11,24 @@
       "page": 2,
       "translations": {
         "en": {
-          "title": "Confirmation Classes at Sts Peter & Paul Nov 8 to Dec 20",
-          "summary": "Confirmation classes for Year I and II on Nov 8, Nov 15, Dec 6, and Dec 20, 2026.",
-          "details": "Classes held at Sts Peter & Paul parish."
+          "title": "Faith Formation Confirmation Classes Sts. Peter & Paul 2026",
+          "summary": "Confirmation classes Year I and II at Sts. Peter & Paul Parish on Nov 8, 15; Dec 6, 20.",
+          "details": "Next meetings: Nov 8, Nov 15, Dec 6, Dec 20, 2026."
         },
         "es": {
-          "title": "Clases de Confirmación en San Pedro y San Pablo del 8 nov al 20 dic",
-          "summary": "Clases de Confirmación Año I y II los días 8, 15 nov, 6 y 20 dic 2026.",
-          "details": "Clases en la parroquia San Pedro y San Pablo."
+          "title": "Clases de Confirmación San Pedro y San Pablo 2026",
+          "summary": "Clases de Confirmación Año I y II en la Parroquia San Pedro y San Pablo los días 8 y 15 de noviembre, 6 y 20 de diciembre.",
+          "details": "Próximas reuniones: 8 nov, 15 nov, 6 dic, 20 dic 2026."
         },
         "ht": {
-          "title": "Klas Konfimatyon nan Pyè ak Pòl Sen yo 8 nov - 20 desanm",
-          "summary": "Klas Konfimatyon Premye ak Dezyèm Ane 8, 15 nov, 6 ak 20 desanm 2026.",
-          "details": "Klas nan pawas Pyè ak Pòl Sen yo."
+          "title": "Klas Konfimatyon Pyè ak Pòl Sen yo 2026",
+          "summary": "Klas konfimasyon Premye ak Dezyèm Ane nan Pawas Pyè ak Pòl Sen yo 8, 15 novanm; 6, 20 desanm.",
+          "details": "Pwochen reyinyon: 8, 15 novanm; 6, 20 desanm 2026."
         },
         "pt": {
-          "title": "Aulas de Confirmação em São Pedro & Paulo 8 nov a 20 dez",
-          "summary": "Aulas de Confirmação Ano I e II em 8, 15 nov, 6 e 20 dez 2026.",
-          "details": "Aulas realizadas na paróquia São Pedro e Paulo."
+          "title": "Aulas de Confirmação São Pedro & Paulo 2026",
+          "summary": "Aulas de Confirmação Ano I e II na Paróquia São Pedro & Paulo em 8 e 15 nov; 6 e 20 dez.",
+          "details": "Próximas reuniões: 8, 15 nov; 6, 20 dez 2026."
         }
       }
     },
@@ -96,29 +96,29 @@
       "id": "b05800af-5744-46f7-ac7e-8f75a2f1c7d8",
       "kind": "event",
       "publish_at": "2026-10-18T00:00:00-04:00",
-      "expires_at": "2026-12-06T23:59:59-05:00",
+      "expires_at": "2026-12-07T00:00:00-05:00",
       "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
       "page": 2,
       "translations": {
         "en": {
-          "title": "Faith Formation OCIA Meetings at Sts. Peter & Paul",
-          "summary": "Next OCIA meetings for adults preparing for Christian initiation at Sts. Peter & Paul Parish on Nov 1 and Dec 6, 2026.",
-          "details": "Order of Christian Initiation for Adults (OCIA) meetings on Nov 1 and Dec 6, 2026."
+          "title": "Faith Formation OCIA Sts. Peter & Paul 2026",
+          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6 at Sts. Peter & Paul Parish.",
+          "details": "Next 2026 meetings: November 1st and December 6th."
         },
         "es": {
-          "title": "Reuniones de OCIA para Formación en la Fe en Sts. Peter & Paul",
-          "summary": "Próximas reuniones de OCIA para adultos que se preparan para la iniciación cristiana en la parroquia Sts. Peter & Paul el 1 de noviembre y 6 de diciembre de 2026.",
-          "details": "Orden de Iniciación Cristiana para Adultos (OCIA) los días 1 de noviembre y 6 de diciembre de 2026."
+          "title": "Formación en la Fe OCIA San Pedro y San Pablo 2026",
+          "summary": "Reuniones de Orden de Iniciación Cristiana para Adultos el 1 de noviembre y 6 de diciembre en la Parroquia de San Pedro y San Pablo.",
+          "details": "Próximas reuniones: 1 de noviembre y 6 de diciembre de 2026."
         },
         "ht": {
-          "title": "Rankont OCIA nan Fòmasyon Lafwa nan Sts. Peter & Paul",
-          "summary": "Pwochenn rankont OCIA pou granmoun k ap prepare pou inisyasyon kretyen nan parwaz Sts. Peter & Paul 1 novanm ak 6 desanm 2026.",
-          "details": "Lòd Inisyasyon Krisyèn pou Granmoun (OCIA) 1 novanm ak 6 desanm 2026."
+          "title": "Fòmasyon nan Lafwa OICA Pyè ak Pòl Sen yo 2026",
+          "summary": "Reyinyon Lòd Inisyasyon Krisyèn pou Granmoun 1 novanm ak 6 desanm nan Pawas Pyè ak Pòl Sen yo.",
+          "details": "Pwochen reyinyon 2026: 1er novanm ak 6 desanm."
         },
         "pt": {
-          "title": "Reuniões OCIA de Formação na Fé em Sts. Peter & Paul",
-          "summary": "Próximas reuniões OCIA para adultos preparando iniciação cristã na paróquia Sts. Peter & Paul em 1 de novembro e 6 de dezembro de 2026.",
-          "details": "Ordem de Iniciação Cristã para Adultos (OCIA) em 1 de novembro e 6 de dezembro de 2026."
+          "title": "Formação na Fé OCIA São Pedro & Paulo 2026",
+          "summary": "Reuniões de Ordem de Iniciação Cristã para Adultos em 1º de novembro e 6 de dezembro na Paróquia São Pedro & Paulo.",
+          "details": "Próximas reuniões: 1 de novembro e 6 de dezembro de 2026."
         }
       }
     },
@@ -179,6 +179,216 @@
           "title": "Aulas de Confirmação em Sts. Peter & Paul",
           "summary": "Aulas de Confirmação Ano I e II na paróquia Sts. Peter & Paul em 8 e 15 nov, 6 e 20 dez 2026.",
           "details": "Aulas de Confirmação em datas programadas de novembro e dezembro."
+        }
+      }
+    },
+    {
+      "id": "53b59989-db95-49eb-bdc7-90cb13ad1984",
+      "kind": "event",
+      "publish_at": "2026-11-29T00:00:00-05:00",
+      "expires_at": "2026-12-26T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Giving Tree Charity Drive",
+          "summary": "St. Mary and Sts. Peter & Paul parishes invite participation in the Giving Tree charity, providing gifts for neighbors in need during the Christmas season.",
+          "details": "The Giving Tree symbolizes gratitude to God; parishioners are encouraged to support tags representing needs like coats or meals."
+        },
+        "es": {
+          "title": "Campaña de Caridad Árbol de la Generosidad",
+          "summary": "Las parroquias St. Mary y Sts. Peter & Paul invitan a participar en la campaña de caridad Árbol de la Generosidad, brindando regalos a vecinos necesitados en Navidad.",
+          "details": "El Árbol simboliza gratitud a Dios; se anima a los feligreses a apoyar las etiquetas con necesidades como abrigos o comidas."
+        },
+        "ht": {
+          "title": "Kanpay Charite Pyebwa Donasyon",
+          "summary": "Pawasy St. Mary ak Sts. Peter & Paul envite patisipasyon nan Kanpay Pyebwa Donasyon pou bay kado pou vwazen ki nan bezwen nan sezon Nwèl la.",
+          "details": "Pyebwa Donasyon an se yon senbòl gratitid bay Bondye; pawasyen yo ankouraje pou sipòte etikèt ki pote bezwen tankou rad oswa manje."
+        },
+        "pt": {
+          "title": "Campanha de Caridade Árvore da Generosidade",
+          "summary": "As paróquias St. Mary e Sts. Peter & Paul convidam para participar da campanha da Árvore da Generosidade, oferecendo presentes para vizinhos necessitados no Natal.",
+          "details": "A Árvore simboliza gratidão a Deus; os paroquianos são convidados a apoiar as etiquetas representando necessidades como casacos ou refeições."
+        }
+      }
+    },
+    {
+      "id": "32825d1b-6175-4de1-9633-fbfc7621fac6",
+      "kind": "event",
+      "publish_at": "2026-11-22T00:00:00-05:00",
+      "expires_at": "2026-12-06T16:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Holiday Bazaar 2026 at Sts. Peter & Paul",
+          "summary": "Holiday Bazaar open Dec 5, 9am-5pm and Dec 6, 11am-4pm at Sts. Peter & Paul Church, featuring crafts, gifts, vendor spaces.",
+          "details": "Dec 5, 9am-5pm and Dec 6, 11am-4pm at Sts. Peter & Paul, 181 Elizabeth St. Norwich, CT."
+        },
+        "es": {
+          "title": "Bazar Navideño 2026 en San Pedro y San Pablo",
+          "summary": "Bazar Navideño abierto 5 de diciembre, 9am-5pm y 6 de diciembre, 11am-4pm en la iglesia San Pedro y San Pablo.",
+          "details": "5 dic 9am-5pm y 6 dic 11am-4pm en San Pedro y San Pablo, 181 Elizabeth St."
+        },
+        "ht": {
+          "title": "Fwa Nwèl 2026 nan Pyè ak Pòl Sen yo",
+          "summary": "Fwa Nwèl ouvè 5 desanm, 9am-5pm ak 6 desanm, 11am-4pm nan Legliz Pyè ak Pòl Sen yo, ak atizana, kado ak espas vandè.",
+          "details": "5 desanm 9am-5pm ak 6 desanm 11am-4pm nan 181 Elizabeth St., Norwich, CT."
+        },
+        "pt": {
+          "title": "Feira de Natal 2026 em São Pedro & Paulo",
+          "summary": "Feira de Natal aberta de 5 dez, 9h-17h e 6 dez, 11h-16h na Igreja São Pedro & Paulo com artesanato e vendas.",
+          "details": "5 dez 9h-17h e 6 dez 11h-16h em 181 Elizabeth St., Norwich, CT."
+        }
+      }
+    },
+    {
+      "id": "5e9fadea-6913-40f5-a094-d0432b6b49ad",
+      "kind": "event",
+      "publish_at": "2026-11-15T00:00:00-05:00",
+      "expires_at": "2026-12-06T16:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261115B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Holiday Bazaar 2026 Vendor Call",
+          "summary": "Holiday Bazaar December 5, 9 AM–5 PM and December 6, 11 AM–4 PM at Sts. Peter & Paul Church.",
+          "details": "Vendors can reserve tables of various sizes; call soon for availability."
+        },
+        "es": {
+          "title": "Convocatoria para Vendedores del Bazar Navideño 2026",
+          "summary": "Bazar Navideño el 5 de diciembre de 9 a 17 h y 6 de diciembre de 11 a 16 h en la Iglesia San Pedro y San Pablo.",
+          "details": "Los vendedores pueden reservar mesas de varios tamaños; llamar pronto para disponibilidad."
+        },
+        "ht": {
+          "title": "Apèl pou Vandè Bazar Nwèl 2026",
+          "summary": "Bazar Nwèl nan 5 desanm 9am-5pm ak 6 desanm 11am-4pm nan Legliz Pyè ak Pòl Sen yo.",
+          "details": "Vandè ka rezève tab diferan gwosè; rele byento pou disponiblite."
+        },
+        "pt": {
+          "title": "Convocação de Vendedores para Bazar de Natal 2026",
+          "summary": "Bazar de Natal em 5 de dezembro das 9h às 17h e 6 de dezembro das 11h às 16h na Igreja São Pedro e São Paulo.",
+          "details": "Vendedores podem reservar mesas de vários tamanhos; ligue em breve para disponibilidade."
+        }
+      }
+    },
+    {
+      "id": "40ca20bc-2479-4e41-896e-0c29cd2e3bbc",
+      "kind": "event",
+      "publish_at": "2026-12-05T22:09:50.566379-05:00",
+      "expires_at": "2026-12-11T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "Eucharistic Holy Hour for Vocations at St. Thomas and St. Anne",
+          "summary": "On Dec 11, 2026, join a Holy Hour at St. Thomas and St. Anne, Voluntown to pray for vocations to priesthood and consecrated life.",
+          "details": "Holy Hour at 6:00 PM for those called to priesthood or consecrated life and those applying to the Diocese."
+        },
+        "es": {
+          "title": "Hora Santa Eucarística por las Vocaciones en St. Thomas y St. Anne",
+          "summary": "El 11 de diciembre de 2026, únase a una Hora Santa en St. Thomas y St. Anne, Voluntown para orar por vocaciones al sacerdocio y vida consagrada.",
+          "details": "Hora Santa a las 6:00 p.m. para quienes son llamados al sacerdocio o vida consagrada y quienes aplican a la Diócesis."
+        },
+        "ht": {
+          "title": "Lè Sen Ekaristik pou Vokasyon nan St. Thomas ak St. Anne",
+          "summary": "Nan 11 desanm 2026, vini nan yon Lè Sen nan St. Thomas ak St. Anne, Voluntown pou lapriyè pou vokasyon nan lavi prèt ak konsakre.",
+          "details": "Lè Sen a 6:00 nan aswè pou moun ki jwenn apèl nan lavi prèt oswa lavi konsakre ak moun kap aplike nan Dyosèz la."
+        },
+        "pt": {
+          "title": "Hora Santa Eucarística pelas Vocações em St. Thomas e St. Anne",
+          "summary": "Em 11 de dezembro de 2026, participe de uma Hora Santa em St. Thomas e St. Anne, Voluntown para orar pelas vocações ao sacerdócio e vida consagrada.",
+          "details": "Hora Santa às 18h para aqueles chamados ao sacerdócio ou vida consagrada e em processo de inscrição na Diocese."
+        }
+      }
+    },
+    {
+      "id": "db1a8ffb-9fc5-4085-9567-17a28f5e14f6",
+      "kind": "event",
+      "publish_at": "2026-12-05T22:09:50.566379-05:00",
+      "expires_at": "2026-12-12T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Our Lady of Guadalupe Celebration at Cathedral of St. Patrick",
+          "summary": "On Dec 12, 2026, join the bilingual Mass and rosary at Cathedral of St. Patrick in Norwich, CT honoring Our Lady of Guadalupe.",
+          "details": "6:30 PM Rosary and Confessions; 7:00 PM Bilingual Holy Mass; led by Bishop Richard F. Reidy."
+        },
+        "es": {
+          "title": "Celebración de Nuestra Señora de Guadalupe en la Catedral de St. Patrick",
+          "summary": "El 12 de diciembre de 2026, participe en la Misa bilingüe y rosario en la Catedral de St. Patrick en Norwich, CT en honor a Nuestra Señora de Guadalupe.",
+          "details": "6:30 PM Rosario y Confesiones; 7:00 PM Misa Bilingüe; presidida por el Obispo Richard F. Reidy."
+        },
+        "ht": {
+          "title": "Selebrasyon Our Lady of Guadalupe nan Katedral St. Patrick",
+          "summary": "Nan 12 desanm 2026, vini nan Mès bileng ak rozè nan Katedral St. Patrick nan Norwich, CT pou onore Our Lady of Guadalupe.",
+          "details": "6:30 PM Wozè ak Konfesyon; 7:00 PM Mès Bilenj; prete pa Evèk Richard F. Reidy."
+        },
+        "pt": {
+          "title": "Celebração de Nossa Senhora de Guadalupe na Catedral de St. Patrick",
+          "summary": "Em 12 de dezembro de 2026, participe da Missa bilíngue e rosário na Catedral de St. Patrick em Norwich, CT em homenagem a Nossa Senhora de Guadalupe.",
+          "details": "18h30 Terço e Confissões; 19h00 Missa Bilíngue; celebrante principal Bispo Richard F. Reidy."
+        }
+      }
+    },
+    {
+      "id": "e6c88963-1029-4d3b-8af8-113dbf89af84",
+      "kind": "announcement",
+      "publish_at": "2026-11-22T00:00:00-05:00",
+      "expires_at": "2026-12-06T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Faith Formation Sacrament Registration St. Mary",
+          "summary": "Registration is open for young people and adults wishing to complete Baptism, First Communion, and Confirmation sacraments.",
+          "details": "Open registration for sacraments at St. Mary Parish."
+        },
+        "es": {
+          "title": "Inscripción para Sacramentos Formación en la Fe Santa María",
+          "summary": "Inscripciones abiertas para jóvenes y adultos que desean completar Bautismo, Primera Comunión y Confirmación.",
+          "details": "Inscripciones abiertas para sacramentos en parroquia Santa María."
+        },
+        "ht": {
+          "title": "Enskripsyon Sakreman Fòmasyon nan Lafwa Sainte-Marie",
+          "summary": "Enskripsyon louvri pou jèn ak granmoun ki vle konplete Batis, Premye Kominyon ak Konfimasyon.",
+          "details": "Enskripsyon ouvè pou sakreman nan pawas Sainte-Marie."
+        },
+        "pt": {
+          "title": "Inscrição para Sacramentos Formação na Fé Santa Maria",
+          "summary": "Inscrições abertas para jovens e adultos que desejam completar Batismo, Primeira Comunhão e Confirmação.",
+          "details": "Inscrições abertas para sacramentos na paróquia Santa Maria."
+        }
+      }
+    },
+    {
+      "id": "18b34d44-560c-4f3a-b4dd-9ea5e72b7f8e",
+      "kind": "announcement",
+      "publish_at": "2026-11-29T00:00:00-05:00",
+      "expires_at": "2026-12-13T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Annual Catholic Appeal Donation Update",
+          "summary": "As of November 2026, SS Peter & Paul Parish donated $20,053.50 (81.19% of goal) and St. Mary Parish donated $13,671 (91.71% of goal). Donations accepted until Dec 31.",
+          "details": "Parishioners encouraged to donate to the 2026 Annual Catholic Appeal before December 31."
+        },
+        "es": {
+          "title": "Actualización de Donaciones a la Campaña Católica Anual",
+          "summary": "En noviembre 2026, la parroquia SS Peter & Paul donó $20,053.50 (81.19% de la meta) y St. Mary donó $13,671 (91.71%). Se aceptan donaciones hasta el 31 de diciembre.",
+          "details": "Se anima a los feligreses a donar a la Campaña Católica Anual 2026 antes del 31 de diciembre."
+        },
+        "ht": {
+          "title": "Mizajou sou Don Apèl Katolik Anyèl",
+          "summary": "Kòm novanm 2026, pawas SS Peter & Paul bay $20,053.50 (81.19% nan objektif) ak St. Mary bay $13,671 (91.71%). Donasyon aksepte jiska 31 desanm.",
+          "details": "Pawasyen envite bay nan Apèl Katolik Anyèl 2026 anvan 31 desanm."
+        },
+        "pt": {
+          "title": "Atualização das Doações ao Apelo Católico Anual",
+          "summary": "Até novembro de 2026, a paróquia SS Peter & Paul doou $20.053,50 (81,19% da meta) e a St. Mary doou $13.671 (91,71%). Doações aceitas até 31 de dezembro.",
+          "details": "Paroquianos são incentivados a doar ao Apelo Católico Anual 2026 até 31 de dezembro."
         }
       }
     },
