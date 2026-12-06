@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T22:09:50.566379-05:00",
+  "updated_at": "2026-12-06T09:14:08.741803-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -29,36 +29,6 @@
           "title": "Aulas de Confirmação São Pedro & Paulo 2026",
           "summary": "Aulas de Confirmação Ano I e II na Paróquia São Pedro & Paulo em 8 e 15 nov; 6 e 20 dez.",
           "details": "Próximas reuniões: 8, 15 nov; 6, 20 dez 2026."
-        }
-      }
-    },
-    {
-      "id": "7ab34da0-73bb-478a-9dbd-88757f535041",
-      "kind": "event",
-      "publish_at": "2026-11-15T00:00:00-05:00",
-      "expires_at": "2026-12-07T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "OCIA Meetings at Sts Peter & Paul Nov 1 & Dec 6, 2026",
-          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6, 2026.",
-          "details": "Meetings held at Sts Peter & Paul parish."
-        },
-        "es": {
-          "title": "Reuniones OCIA en San Pedro y San Pablo 1 nov y 6 dic 2026",
-          "summary": "Reuniones de la Orden de Iniciación Cristiana para Adultos los días 1 de nov y 6 de dic 2026.",
-          "details": "Reuniones en la parroquia San Pedro y San Pablo."
-        },
-        "ht": {
-          "title": "Reyinyon OCIA nan Pyè ak Pòl Sen yo 1 nov ak 6 desanm 2026",
-          "summary": "Lòd Inisyasyon Krisyèn pou Granmoun reyinyon 1 nov ak 6 desanm 2026.",
-          "details": "Reyinyon nan pawas Pyè ak Pòl Sen yo."
-        },
-        "pt": {
-          "title": "Reuniões OCIA em São Pedro & Paulo 1 nov e 6 dez 2026",
-          "summary": "Encontros da Ordem de Iniciação Cristã para Adultos em 1 nov e 6 dez 2026.",
-          "details": "Reuniões realizadas na paróquia São Pedro e Paulo."
         }
       }
     },
@@ -101,24 +71,24 @@
       "page": 2,
       "translations": {
         "en": {
-          "title": "Faith Formation OCIA Sts. Peter & Paul 2026",
-          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6 at Sts. Peter & Paul Parish.",
-          "details": "Next 2026 meetings: November 1st and December 6th."
+          "title": "OCIA Meetings at Sts Peter & Paul Nov 1 & Dec 6, 2026",
+          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6, 2026.",
+          "details": "Meetings held at Sts Peter & Paul parish."
         },
         "es": {
-          "title": "Formación en la Fe OCIA San Pedro y San Pablo 2026",
-          "summary": "Reuniones de Orden de Iniciación Cristiana para Adultos el 1 de noviembre y 6 de diciembre en la Parroquia de San Pedro y San Pablo.",
-          "details": "Próximas reuniones: 1 de noviembre y 6 de diciembre de 2026."
+          "title": "Reuniones OCIA en San Pedro y San Pablo 1 nov y 6 dic 2026",
+          "summary": "Reuniones de la Orden de Iniciación Cristiana para Adultos los días 1 de nov y 6 de dic 2026.",
+          "details": "Reuniones en la parroquia San Pedro y San Pablo."
         },
         "ht": {
-          "title": "Fòmasyon nan Lafwa OICA Pyè ak Pòl Sen yo 2026",
-          "summary": "Reyinyon Lòd Inisyasyon Krisyèn pou Granmoun 1 novanm ak 6 desanm nan Pawas Pyè ak Pòl Sen yo.",
-          "details": "Pwochen reyinyon 2026: 1er novanm ak 6 desanm."
+          "title": "Reyinyon OCIA nan Pyè ak Pòl Sen yo 1 nov ak 6 desanm 2026",
+          "summary": "Lòd Inisyasyon Krisyèn pou Granmoun reyinyon 1 nov ak 6 desanm 2026.",
+          "details": "Reyinyon nan pawas Pyè ak Pòl Sen yo."
         },
         "pt": {
-          "title": "Formação na Fé OCIA São Pedro & Paulo 2026",
-          "summary": "Reuniões de Ordem de Iniciação Cristã para Adultos em 1º de novembro e 6 de dezembro na Paróquia São Pedro & Paulo.",
-          "details": "Próximas reuniões: 1 de novembro e 6 de dezembro de 2026."
+          "title": "Reuniões OCIA em São Pedro & Paulo 1 nov e 6 dez 2026",
+          "summary": "Encontros da Ordem de Iniciação Cristã para Adultos em 1 nov e 6 dez 2026.",
+          "details": "Reuniões realizadas na paróquia São Pedro e Paulo."
         }
       }
     },
@@ -273,6 +243,36 @@
       }
     },
     {
+      "id": "5f426249-b20f-4eba-a8c3-c51fdf653aa5",
+      "kind": "event",
+      "publish_at": "2026-12-06T09:14:08.707727-05:00",
+      "expires_at": "2027-01-02T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Holiday Mass Schedule 2026",
+          "summary": "Mass schedule includes Immaculate Conception Dec 8, Christmas Eve Dec 24, Christmas Day Dec 25, New Year’s Eve Dec 31, and Solemnity of Mary Jan 1.",
+          "details": "See page 5 for Mass times at Sts. Peter & Paul and St. Mary."
+        },
+        "es": {
+          "title": "Horario de Misas Festivas 2026",
+          "summary": "Horario incluye Inmaculada Concepción 8 Dic, Nochebuena 24 Dic, Navidad 25 Dic, Nochevieja 31 Dic, y Solemnidad de María 1 Ene.",
+          "details": "Ver página 5 para horarios en Santos Pedro y Pablo y Santa María."
+        },
+        "ht": {
+          "title": "Orè Mès Fèt 2026",
+          "summary": "Orè pou Immaculate Conception 8 Des, Nwèl Aswè 24 Des, Jou Nwèl 25 Des, Nouvèl Ane Aswè 31 Des, ak Solanite Mari 1 Janvye.",
+          "details": "Gade paj 5 pou lè Mès nan St. Pyè ak St. Pòl ak St. Mary."
+        },
+        "pt": {
+          "title": "Horário de Missas Festivas 2026",
+          "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
+          "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
+        }
+      }
+    },
+    {
       "id": "40ca20bc-2479-4e41-896e-0c29cd2e3bbc",
       "kind": "event",
       "publish_at": "2026-12-05T22:09:50.566379-05:00",
@@ -299,6 +299,66 @@
           "title": "Hora Santa Eucarística pelas Vocações em St. Thomas e St. Anne",
           "summary": "Em 11 de dezembro de 2026, participe de uma Hora Santa em St. Thomas e St. Anne, Voluntown para orar pelas vocações ao sacerdócio e vida consagrada.",
           "details": "Hora Santa às 18h para aqueles chamados ao sacerdócio ou vida consagrada e em processo de inscrição na Diocese."
+        }
+      }
+    },
+    {
+      "id": "74ab7164-06c8-4800-bd12-2f9a4207d2a8",
+      "kind": "event",
+      "publish_at": "2026-12-06T09:14:08.707703-05:00",
+      "expires_at": "2026-12-11T19:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Eucharistic Holy Hour for Vocations Dec 11",
+          "summary": "Pray for priestly and consecrated religious vocations at St. Thomas & St. Anne, Voluntown on Dec 11, 6:00 p.m. All invited.",
+          "details": "Dec 11, 2026, 6 p.m., St. Thomas and St. Anne, Voluntown."
+        },
+        "es": {
+          "title": "Hora Santa Eucarística por Vocaciones 11 Dic",
+          "summary": "Ore por vocaciones sacerdotales y religiosas el 11 de diciembre a las 6 p.m. en San Thomas y Santa Ana, Voluntown. Todos invitados.",
+          "details": "11 de diciembre de 2026, 6 p.m., San Thomas y Santa Ana, Voluntown."
+        },
+        "ht": {
+          "title": "Lè Sakre Ekaristik pou Vokasyon 11 Desanm",
+          "summary": "Lapriyè pou vokasyon legliz ak relijye nan St. Thomas ak St. Anne, Voluntown, 11 desanm 6:00 p.m. Tout moun envite.",
+          "details": "11 desanm 2026, 6 p.m., St. Thomas ak St. Anne, Voluntown."
+        },
+        "pt": {
+          "title": "Hora Santa Eucarística para Vocações 11 Dez",
+          "summary": "Ore por vocações sacerdotais e religiosas em St. Thomas & St. Anne, Voluntown, 11 Dez, 18h. Todos convidados.",
+          "details": "11 de dezembro de 2026, 18h, St. Thomas e St. Anne, Voluntown."
+        }
+      }
+    },
+    {
+      "id": "96fc0404-f7cb-45db-98c5-4187ec13c265",
+      "kind": "event",
+      "publish_at": "2026-12-06T09:14:08.707672-05:00",
+      "expires_at": "2026-12-12T22:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Our Lady of Guadalupe Celebration Dec 12",
+          "summary": "Join celebration at Cathedral of St. Patrick, Dec 12, 6:30 p.m. Rosary & Confessions; 7:00 p.m. bilingual Holy Mass with Principal Celebrant Bishop Richard F. Reha.",
+          "details": "Dec 12, 2026, Cathedral of St. Patrick, 201 Broadway, Norwich, CT."
+        },
+        "es": {
+          "title": "Celebración de Nuestra Señora de Guadalupe 12 Dic",
+          "summary": "Únase a la celebración en la Catedral de San Patricio, 12 de diciembre, 6:30 p.m. Rosario y confesiones; 7:00 p.m. Misa bilingüe con obispo Reha.",
+          "details": "12 de diciembre de 2026, Catedral de San Patricio, 201 Broadway, Norwich, CT."
+        },
+        "ht": {
+          "title": "Selebrasyon Our Lady of Guadalupe 12 Desanm",
+          "summary": "Vini nan katedral St. Patrick, 12 desanm 6:30 p.m. Wòzari ak konfès; 7:00 p.m. Mès bileng ak Evèk Reha.",
+          "details": "12 desanm 2026, Katedral St. Patrick, 201 Broadway, Norwich, CT."
+        },
+        "pt": {
+          "title": "Celebração de Nossa Senhora de Guadalupe 12 Dez",
+          "summary": "Participe em celebração na Catedral de St. Patrick, 12 de dezembro, 18h30 Rosário e Confissões; 19h Missa bilingue com bispo Reha.",
+          "details": "12 de dezembro de 2026, Catedral de St. Patrick, 201 Broadway, Norwich, CT."
         }
       }
     },
@@ -333,32 +393,32 @@
       }
     },
     {
-      "id": "e6c88963-1029-4d3b-8af8-113dbf89af84",
-      "kind": "announcement",
-      "publish_at": "2026-11-22T00:00:00-05:00",
-      "expires_at": "2026-12-06T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
+      "id": "2988fe73-eb16-4b3b-a53a-a2c6d8d4be89",
+      "kind": "event",
+      "publish_at": "2026-12-06T09:14:08.707514-05:00",
+      "expires_at": "2026-12-15T12:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
       "page": 2,
       "translations": {
         "en": {
-          "title": "Faith Formation Sacrament Registration St. Mary",
-          "summary": "Registration is open for young people and adults wishing to complete Baptism, First Communion, and Confirmation sacraments.",
-          "details": "Open registration for sacraments at St. Mary Parish."
+          "title": "Eucharistic Adoration at Sts Peter & Paul Dec 15",
+          "summary": "Join for quiet prayer and reflection with Eucharistic Adoration, Tuesday, Dec 15, 11:00 a.m. at Sts. Peter & Paul Church. Fraternal gathering follows.",
+          "details": "Date: Dec 15, 2026, 11 a.m., Sts. Peter & Paul Church."
         },
         "es": {
-          "title": "Inscripción para Sacramentos Formación en la Fe Santa María",
-          "summary": "Inscripciones abiertas para jóvenes y adultos que desean completar Bautismo, Primera Comunión y Confirmación.",
-          "details": "Inscripciones abiertas para sacramentos en parroquia Santa María."
+          "title": "Adoración Eucarística en Santos Pedro y Pablo 15 Dic",
+          "summary": "Únase para oración en silencio y reflexión con Adoración Eucarística, martes 15 de diciembre, 11:00 a.m. en la Iglesia Santos Pedro y Pablo.",
+          "details": "Fecha: 15 de diciembre de 2026, 11 a.m., Iglesia Santos Pedro y Pablo."
         },
         "ht": {
-          "title": "Enskripsyon Sakreman Fòmasyon nan Lafwa Sainte-Marie",
-          "summary": "Enskripsyon louvri pou jèn ak granmoun ki vle konplete Batis, Premye Kominyon ak Konfimasyon.",
-          "details": "Enskripsyon ouvè pou sakreman nan pawas Sainte-Marie."
+          "title": "Adorasyon Ekaristik Legliz Sen Pyè ak Sen Pòl 15 Des",
+          "summary": "Vini pou lapriyè trankil ak refleksyon ak Adorasyon Ekaristik, madi 15 desanm, 11:00 a.m., nan Legliz Sen Pyè ak Sen Pòl.",
+          "details": "Dat: 15 desanm 2026, 11 a.m., Legliz Sen Pyè ak Sen Pòl."
         },
         "pt": {
-          "title": "Inscrição para Sacramentos Formação na Fé Santa Maria",
-          "summary": "Inscrições abertas para jovens e adultos que desejam completar Batismo, Primeira Comunhão e Confirmação.",
-          "details": "Inscrições abertas para sacramentos na paróquia Santa Maria."
+          "title": "Adoração Eucarística em Santos Pedro e Paulo 15 Dez",
+          "summary": "Participe para oração silenciosa e reflexão com Adoração Eucarística, terça, 15 de dezembro, 11:00 h, na Igreja Santos Pedro e Paulo.",
+          "details": "Data: 15 de dezembro de 2026, 11h, Igreja Santos Pedro e Paulo."
         }
       }
     },
