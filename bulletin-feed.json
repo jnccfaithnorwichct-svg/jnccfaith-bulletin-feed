@@ -1,7 +1,217 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-05T21:11:33.404142-05:00",
+  "updated_at": "2026-12-05T21:52:35.088292-05:00",
   "items": [
+    {
+      "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
+      "kind": "event",
+      "publish_at": "2026-10-18T00:00:00-04:00",
+      "expires_at": "2026-12-21T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261025B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Confirmation Class at Sts. Peter & Paul Oct 25-Dec 20",
+          "summary": "Confirmation classes for Year I and II candidates at Sts. Peter & Paul church hall from Oct 25 to Dec 20, 2026 at 4 p.m.",
+          "details": "Sessions on Oct 25, Nov 8, Nov 15, Dec 6, Dec 20 at 4 p.m."
+        },
+        "es": {
+          "title": "Clases de Confirmación San Pedro y San Pablo 25 oct-20 dic",
+          "summary": "Clases de confirmación para años I y II en salón parroquial de San Pedro y San Pablo de oct 25 a dic 20, 2026 a las 4 p.m.",
+          "details": "Sesiones en 25 oct, 8 nov, 15 nov, 6 dic, 20 dic a las 4 p.m."
+        },
+        "ht": {
+          "title": "Klas Konfimasyon Sen Pyè ak Pòl 25 okt-20 desanm",
+          "summary": "Klas Konfimasyon pou Ane I ak II nan Sal Pawas Sen Pyè ak Pòl soti 25 oktòb pou rive 20 desanm 2026 a 4:00 p.m.",
+          "details": "Sesyon nan 25 oktòb, 8 novanm, 15 novanm, 6 desanm, 20 desanm a 4 p.m."
+        },
+        "pt": {
+          "title": "Aulas de Confirmação São Pedro e Paulo 25 out-20 dez",
+          "summary": "Aulas de confirmação para anos I e II no salão paroquial São Pedro e Paulo de 25 out a 20 dez 2026 às 16h.",
+          "details": "Sessões em 25 out, 8 nov, 15 nov, 6 dez, 20 dez às 16h."
+        }
+      }
+    },
+    {
+      "id": "789bd1f4-d749-4daa-814e-650436ebacd2",
+      "kind": "event",
+      "publish_at": "2026-11-22T00:00:00-05:00",
+      "expires_at": "2026-12-07T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "OCIA Meetings at Sts Peter & Paul Nov 1 & Dec 6, 2026",
+          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6, 2026.",
+          "details": "Meetings held at Sts Peter & Paul parish."
+        },
+        "es": {
+          "title": "Reuniones OCIA en San Pedro y San Pablo 1 nov y 6 dic 2026",
+          "summary": "Reuniones de la Orden de Iniciación Cristiana para Adultos los días 1 de nov y 6 de dic 2026.",
+          "details": "Reuniones en la parroquia San Pedro y San Pablo."
+        },
+        "ht": {
+          "title": "Reyinyon OCIA nan Pyè ak Pòl Sen yo 1 nov ak 6 desanm 2026",
+          "summary": "Lòd Inisyasyon Krisyèn pou Granmoun reyinyon 1 nov ak 6 desanm 2026.",
+          "details": "Reyinyon nan pawas Pyè ak Pòl Sen yo."
+        },
+        "pt": {
+          "title": "Reuniões OCIA em São Pedro & Paulo 1 nov e 6 dez 2026",
+          "summary": "Encontros da Ordem de Iniciação Cristã para Adultos em 1 nov e 6 dez 2026.",
+          "details": "Reuniões realizadas na paróquia São Pedro e Paulo."
+        }
+      }
+    },
+    {
+      "id": "7ab34da0-73bb-478a-9dbd-88757f535041",
+      "kind": "event",
+      "publish_at": "2026-11-15T00:00:00-05:00",
+      "expires_at": "2026-12-07T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261115B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "OCIA Meetings for 2026",
+          "summary": "Order of Christian Initiation for Adults (OCIA) meetings scheduled for November 1 and December 6, 2026.",
+          "details": "Sts. Peter & Paul Parish, meetings on Nov 1 and Dec 6."
+        },
+        "es": {
+          "title": "Reuniones de OCIA para 2026",
+          "summary": "Reuniones de la Orden de Iniciación Cristiana para Adultos programadas para el 1 de noviembre y 6 de diciembre de 2026.",
+          "details": "Parroquia San Pedro y San Pablo, reuniones el 1 de noviembre y 6 de diciembre."
+        },
+        "ht": {
+          "title": "Reyinyon OCIA pou 2026",
+          "summary": "Reyinyon Lòd Inisyasyon Krisyen pou Granmoun pwograme pou 1 novanm ak 6 desanm 2026.",
+          "details": "Pawasy Sts. Peter & Paul, reyinyon 1 novanm ak 6 desanm."
+        },
+        "pt": {
+          "title": "Reuniões OCIA para 2026",
+          "summary": "Reuniões da Ordem de Iniciação Cristã para Adultos marcadas para 1 de novembro e 6 de dezembro de 2026.",
+          "details": "Paróquia São Pedro e Paulo, reuniões em 1º de novembro e 6 de dezembro."
+        }
+      }
+    },
+    {
+      "id": "81fadde7-a702-43fb-9411-960207d6aa61",
+      "kind": "event",
+      "publish_at": "2026-11-01T00:00:00-04:00",
+      "expires_at": "2026-12-21T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261101B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Faith Formation at Sts. Peter & Paul and St. Mary",
+          "summary": "Sts. Peter & Paul OCIA meets Nov 1 and Dec 6, Confirmation class meets Nov 8, 15, Dec 6, 20; St. Mary classes Sundays starting at 10 a.m.",
+          "details": "OCIA Nov 1 & Dec 6; Confirmation Nov 8, 15 & Dec 6, 20; St. Mary Faith Formation Sundays 10 a.m. Mass."
+        },
+        "es": {
+          "title": "Formación en la Fe en San Pedro y San Pablo y Santa María",
+          "summary": "OICA se reúne el 1 de nov y 6 de dic, Confirmación el 8, 15 de nov y 6, 20 de dic; clases en Santa María los domingos a las 10 a.m.",
+          "details": "OICA 1 nov y 6 dic; Confirmación 8,15 nov y 6,20 dic; Formación en Santa María domingos a la 10 a.m."
+        },
+        "ht": {
+          "title": "Fòmasyon nan Lafwa nan Sen Pyè ak Pòl ak Sen Mari",
+          "summary": "OICA reyinyon 1 nov, 6 des; Klas Konfimatyon 8,15 nov, 6,20 des; Fòmasyon Sen Mari chak dimanch 10 a.m.",
+          "details": "OICA 1 nov ak 6 des; Konfimatyon 8,15 nov ak 6,20 des; Fòmasyon Sen Mari dimanch a 10 a.m."
+        },
+        "pt": {
+          "title": "Formação na Fé em São Pedro e Paulo e Santa Maria",
+          "summary": "OICA reúne em 1 nov e 6 dez, Confirmação em 8, 15 nov e 6, 20 dez; aulas em Santa Maria domingos às 10h.",
+          "details": "OICA 1 nov e 6 dez; Confirmação 8,15 nov e 6,20 dez; Formação em Santa Maria domingos às 10h."
+        }
+      }
+    },
+    {
+      "id": "277b86e9-3c07-4698-a1f7-319a64cad7e8",
+      "kind": "event",
+      "publish_at": "2026-11-22T00:00:00-05:00",
+      "expires_at": "2026-12-21T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Confirmation Classes at Sts Peter & Paul Nov 8 to Dec 20",
+          "summary": "Confirmation classes for Year I and II on Nov 8, Nov 15, Dec 6, and Dec 20, 2026.",
+          "details": "Classes held at Sts Peter & Paul parish."
+        },
+        "es": {
+          "title": "Clases de Confirmación en San Pedro y San Pablo del 8 nov al 20 dic",
+          "summary": "Clases de Confirmación Año I y II los días 8, 15 nov, 6 y 20 dic 2026.",
+          "details": "Clases en la parroquia San Pedro y San Pablo."
+        },
+        "ht": {
+          "title": "Klas Konfimatyon nan Pyè ak Pòl Sen yo 8 nov - 20 desanm",
+          "summary": "Klas Konfimatyon Premye ak Dezyèm Ane 8, 15 nov, 6 ak 20 desanm 2026.",
+          "details": "Klas nan pawas Pyè ak Pòl Sen yo."
+        },
+        "pt": {
+          "title": "Aulas de Confirmação em São Pedro & Paulo 8 nov a 20 dez",
+          "summary": "Aulas de Confirmação Ano I e II em 8, 15 nov, 6 e 20 dez 2026.",
+          "details": "Aulas realizadas na paróquia São Pedro e Paulo."
+        }
+      }
+    },
+    {
+      "id": "4585d5fa-3583-40ff-b829-f7f740508893",
+      "kind": "event",
+      "publish_at": "2026-11-08T00:00:00-05:00",
+      "expires_at": "2026-12-21T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261108B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Faith Formation meetings at Sts. Peter & Paul",
+          "summary": "OCIA meetings on Nov 1 and Dec 6; Confirmation classes on Nov 8, 15, Dec 6 and 20.",
+          "details": "Faith Formation sessions for adults and youth; OCIA and Confirmation classes scheduled."
+        },
+        "es": {
+          "title": "Reuniones de Formación en la Fe en San Pedro y San Pablo",
+          "summary": "Reuniones de OICA el 1 de noviembre y 6 de diciembre; clases de Confirmación el 8, 15 de noviembre y 6, 20 de diciembre.",
+          "details": "Sesiones de Formación en la Fe para adultos y jóvenes; clases de OICA y Confirmación programadas."
+        },
+        "ht": {
+          "title": "Fòmasyon nan Lafwa nan Pawas Pyè ak Pòl Sen yo",
+          "summary": "Reyinyon OICA 1 novanm ak 6 desanm; Klas Konfimatyon 8, 15 novanm ak 6, 20 desanm.",
+          "details": "Sesyon Fòmasyon nan Lafwa pou granmoun ak jèn; klas OICA ak Konfimatyon pwograme."
+        },
+        "pt": {
+          "title": "Reuniões de Formação na Fé em São Pedro e São Paulo",
+          "summary": "Reuniões de OCIA em 1 de novembro e 6 de dezembro; aulas de Confirmação em 8, 15 de novembro e 6, 20 de dezembro.",
+          "details": "Sessões de Formação na Fé para adultos e jovens; aulas de OCIA e Confirmação programadas."
+        }
+      }
+    },
+    {
+      "id": "87aac496-92c4-4aa0-b553-c8fbadd405b4",
+      "kind": "event",
+      "publish_at": "2026-11-15T00:00:00-05:00",
+      "expires_at": "2026-12-21T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261115B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Confirmation Classes for 2026",
+          "summary": "Confirmation classes for Year I and II held Nov 8, Nov 15, Dec 6, and Dec 20, 2026 at Sts. Peter & Paul Parish.",
+          "details": "Dates: Nov 8, Nov 15, Dec 6, Dec 20, 2026."
+        },
+        "es": {
+          "title": "Clases de Confirmación para 2026",
+          "summary": "Clases de Confirmación para Año I y II los días 8 y 15 de noviembre, 6 y 20 de diciembre de 2026 en la Parroquia San Pedro y San Pablo.",
+          "details": "Fechas: 8, 15 de noviembre, 6, 20 de diciembre de 2026."
+        },
+        "ht": {
+          "title": "Klas Konfimasyon pou 2026",
+          "summary": "Klas Konfimasyon Ane I ak II fèt 8 novanm, 15 novanm, 6 desanm ak 20 desanm 2026 nan Pawas Sts. Peter & Paul.",
+          "details": "Dat: 8 novanm, 15 novanm, 6 desanm, 20 desanm 2026."
+        },
+        "pt": {
+          "title": "Aulas de Confirmação para 2026",
+          "summary": "Aulas de Confirmação para Ano I e II nos dias 8 e 15 de novembro, 6 e 20 de dezembro de 2026 na Paróquia São Pedro e Paulo.",
+          "details": "Datas: 8, 15 de novembro, 6, 20 de dezembro de 2026."
+        }
+      }
+    },
     {
       "id": "640145ee-2674-47cf-a66a-c676b693b4f4",
       "kind": "event",
@@ -59,66 +269,6 @@
           "title": "Missas da Vigília do Advento em Santos Pedro e Paulo",
           "summary": "Missas em SS Pedro & Paulo de 28 de novembro a 6 de dezembro, incluindo sábado às 16h e domingo às 8h30.",
           "details": "Sábado 28 nov às 16h até domingo 6 dez às 8h30 em SS Pedro & Paulo."
-        }
-      }
-    },
-    {
-      "id": "312aa066-45d0-4e79-b74a-94c3b47ea287",
-      "kind": "announcement",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-13T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "End of Life Ministry Cremation Boxes Availability",
-          "summary": "Free handcrafted cremation boxes available for miscarriages, stillborns, infants, children, and adults through the diocese volunteer ministry.",
-          "details": "Contact diocesan ministry to request boxes for end of life needs."
-        },
-        "es": {
-          "title": "Disponibilidad de Cajas de Cremación del Ministerio de Fin de Vida",
-          "summary": "Cajas artesanales gratuitas para abortos espontáneos, nacidos sin vida, bebés, niños y adultos disponibles a través del ministerio voluntario de la diócesis.",
-          "details": "Contacte al ministerio diocesano para solicitar cajas."
-        },
-        "ht": {
-          "title": "Disponibilite Kimnazyon Bwat nan Ministè Fen Lavi a",
-          "summary": "Bwat kimnazyon gratis, fèt manyèlman, disponib pou manman ki pèdi tibebe, pitit ki fèt mouri, tibebe, timoun ak granmoun nan ministè volontè dyosèz la.",
-          "details": "Kontakte ministè dyosèz la pou mande bwat."
-        },
-        "pt": {
-          "title": "Disponibilidade de Caixas de Cremação do Ministério de Fim de Vida",
-          "summary": "Caixas artesanais gratuitas disponíveis para miscarreios, natimortos, bebês, crianças e adultos por meio do ministério voluntário da diocese.",
-          "details": "Contate o ministério diocesano para solicitar caixas."
-        }
-      }
-    },
-    {
-      "id": "ad2b57db-ca8a-4e33-905b-a182c85a019c",
-      "kind": "announcement",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-13T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "2026 Annual Catholic Appeal Donation Reminder",
-          "summary": "The Annual Catholic Appeal campaign ends Dec 31, 2026. Donations still accepted at SS Peter & Paul and St Mary to reach 100% participation.",
-          "details": "Donation envelopes available; campaign year ends Dec 31, 2026."
-        },
-        "es": {
-          "title": "Recordatorio de Donación para la Campaña Anual Católica 2026",
-          "summary": "La campaña termina el 31 de diciembre de 2026. Se aceptan donaciones para SS Pedro y Pablo y St Mary para alcanzar el 100% de participación.",
-          "details": "Sobres de donación disponibles; campaña finaliza 31 de diciembre de 2026."
-        },
-        "ht": {
-          "title": "Ranmase Lajan pou Apèl Katolik Anyèl 2026",
-          "summary": "Kanpay Apèl Katolik Anyèl ap fini 31 desanm 2026. Donasyon ka toujou fèt nan SS Pyè ak Pòl ak St Mary pou rive nan patisipasyon 100%.",
-          "details": "Anvlòp don disponib; kanpay fini 31 desanm 2026."
-        },
-        "pt": {
-          "title": "Lembrete para Doação na Campanha Anual Católica 2026",
-          "summary": "A campanha termina em 31 de dezembro de 2026. Doações ainda aceitas em SS Pedro & Paulo e St Mary para alcançar 100% de participação.",
-          "details": "Envelopes para doação disponíveis; campanha termina em 31/12/2026."
         }
       }
     }
