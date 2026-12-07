@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-06T09:14:08.741803-05:00",
+  "updated_at": "2026-12-07T09:33:52.000643-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -59,36 +59,6 @@
           "title": "Programas de Formação na Fé em São Pedro & Paulo e Santa Maria",
           "summary": "Sessões para OCIA em 1 de nov e 6 de dez; aulas de Confirmação em 8, 15 nov e 6, 20 dez; aulas em Santa Maria aos domingos às 10h. Inscrições abertas.",
           "details": "OCIA 1 nov e 6 dez; Confirmação 8, 15 nov e 6, 20 dez em São Pedro & Paulo. Aulas Santa Maria domingos 10h."
-        }
-      }
-    },
-    {
-      "id": "b05800af-5744-46f7-ac7e-8f75a2f1c7d8",
-      "kind": "event",
-      "publish_at": "2026-10-18T00:00:00-04:00",
-      "expires_at": "2026-12-07T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "OCIA Meetings at Sts Peter & Paul Nov 1 & Dec 6, 2026",
-          "summary": "Order of Christian Initiation for Adults meetings on Nov 1 and Dec 6, 2026.",
-          "details": "Meetings held at Sts Peter & Paul parish."
-        },
-        "es": {
-          "title": "Reuniones OCIA en San Pedro y San Pablo 1 nov y 6 dic 2026",
-          "summary": "Reuniones de la Orden de Iniciación Cristiana para Adultos los días 1 de nov y 6 de dic 2026.",
-          "details": "Reuniones en la parroquia San Pedro y San Pablo."
-        },
-        "ht": {
-          "title": "Reyinyon OCIA nan Pyè ak Pòl Sen yo 1 nov ak 6 desanm 2026",
-          "summary": "Lòd Inisyasyon Krisyèn pou Granmoun reyinyon 1 nov ak 6 desanm 2026.",
-          "details": "Reyinyon nan pawas Pyè ak Pòl Sen yo."
-        },
-        "pt": {
-          "title": "Reuniões OCIA em São Pedro & Paulo 1 nov e 6 dez 2026",
-          "summary": "Encontros da Ordem de Iniciação Cristã para Adultos em 1 nov e 6 dez 2026.",
-          "details": "Reuniões realizadas na paróquia São Pedro e Paulo."
         }
       }
     },
@@ -179,66 +149,6 @@
           "title": "Campanha de Caridade Árvore da Generosidade",
           "summary": "As paróquias St. Mary e Sts. Peter & Paul convidam para participar da campanha da Árvore da Generosidade, oferecendo presentes para vizinhos necessitados no Natal.",
           "details": "A Árvore simboliza gratidão a Deus; os paroquianos são convidados a apoiar as etiquetas representando necessidades como casacos ou refeições."
-        }
-      }
-    },
-    {
-      "id": "32825d1b-6175-4de1-9633-fbfc7621fac6",
-      "kind": "event",
-      "publish_at": "2026-11-22T00:00:00-05:00",
-      "expires_at": "2026-12-06T16:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261122B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Holiday Bazaar 2026 at Sts. Peter & Paul",
-          "summary": "Holiday Bazaar open Dec 5, 9am-5pm and Dec 6, 11am-4pm at Sts. Peter & Paul Church, featuring crafts, gifts, vendor spaces.",
-          "details": "Dec 5, 9am-5pm and Dec 6, 11am-4pm at Sts. Peter & Paul, 181 Elizabeth St. Norwich, CT."
-        },
-        "es": {
-          "title": "Bazar Navideño 2026 en San Pedro y San Pablo",
-          "summary": "Bazar Navideño abierto 5 de diciembre, 9am-5pm y 6 de diciembre, 11am-4pm en la iglesia San Pedro y San Pablo.",
-          "details": "5 dic 9am-5pm y 6 dic 11am-4pm en San Pedro y San Pablo, 181 Elizabeth St."
-        },
-        "ht": {
-          "title": "Fwa Nwèl 2026 nan Pyè ak Pòl Sen yo",
-          "summary": "Fwa Nwèl ouvè 5 desanm, 9am-5pm ak 6 desanm, 11am-4pm nan Legliz Pyè ak Pòl Sen yo, ak atizana, kado ak espas vandè.",
-          "details": "5 desanm 9am-5pm ak 6 desanm 11am-4pm nan 181 Elizabeth St., Norwich, CT."
-        },
-        "pt": {
-          "title": "Feira de Natal 2026 em São Pedro & Paulo",
-          "summary": "Feira de Natal aberta de 5 dez, 9h-17h e 6 dez, 11h-16h na Igreja São Pedro & Paulo com artesanato e vendas.",
-          "details": "5 dez 9h-17h e 6 dez 11h-16h em 181 Elizabeth St., Norwich, CT."
-        }
-      }
-    },
-    {
-      "id": "5e9fadea-6913-40f5-a094-d0432b6b49ad",
-      "kind": "event",
-      "publish_at": "2026-11-15T00:00:00-05:00",
-      "expires_at": "2026-12-06T16:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261115B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Holiday Bazaar 2026 Vendor Call",
-          "summary": "Holiday Bazaar December 5, 9 AM–5 PM and December 6, 11 AM–4 PM at Sts. Peter & Paul Church.",
-          "details": "Vendors can reserve tables of various sizes; call soon for availability."
-        },
-        "es": {
-          "title": "Convocatoria para Vendedores del Bazar Navideño 2026",
-          "summary": "Bazar Navideño el 5 de diciembre de 9 a 17 h y 6 de diciembre de 11 a 16 h en la Iglesia San Pedro y San Pablo.",
-          "details": "Los vendedores pueden reservar mesas de varios tamaños; llamar pronto para disponibilidad."
-        },
-        "ht": {
-          "title": "Apèl pou Vandè Bazar Nwèl 2026",
-          "summary": "Bazar Nwèl nan 5 desanm 9am-5pm ak 6 desanm 11am-4pm nan Legliz Pyè ak Pòl Sen yo.",
-          "details": "Vandè ka rezève tab diferan gwosè; rele byento pou disponiblite."
-        },
-        "pt": {
-          "title": "Convocação de Vendedores para Bazar de Natal 2026",
-          "summary": "Bazar de Natal em 5 de dezembro das 9h às 17h e 6 de dezembro das 11h às 16h na Igreja São Pedro e São Paulo.",
-          "details": "Vendedores podem reservar mesas de vários tamanhos; ligue em breve para disponibilidade."
         }
       }
     },
