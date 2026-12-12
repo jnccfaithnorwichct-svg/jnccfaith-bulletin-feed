@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11T09:56:02.560132-05:00",
+  "updated_at": "2026-12-12T09:35:31.395277-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -179,66 +179,6 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
-        }
-      }
-    },
-    {
-      "id": "40ca20bc-2479-4e41-896e-0c29cd2e3bbc",
-      "kind": "event",
-      "publish_at": "2026-12-05T22:09:50.566379-05:00",
-      "expires_at": "2026-12-11T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
-      "page": 3,
-      "translations": {
-        "en": {
-          "title": "Eucharistic Holy Hour for Vocations at St. Thomas and St. Anne",
-          "summary": "On Dec 11, 2026, join a Holy Hour at St. Thomas and St. Anne, Voluntown to pray for vocations to priesthood and consecrated life.",
-          "details": "Holy Hour at 6:00 PM for those called to priesthood or consecrated life and those applying to the Diocese."
-        },
-        "es": {
-          "title": "Hora Santa Eucarística por las Vocaciones en St. Thomas y St. Anne",
-          "summary": "El 11 de diciembre de 2026, únase a una Hora Santa en St. Thomas y St. Anne, Voluntown para orar por vocaciones al sacerdocio y vida consagrada.",
-          "details": "Hora Santa a las 6:00 p.m. para quienes son llamados al sacerdocio o vida consagrada y quienes aplican a la Diócesis."
-        },
-        "ht": {
-          "title": "Lè Sen Ekaristik pou Vokasyon nan St. Thomas ak St. Anne",
-          "summary": "Nan 11 desanm 2026, vini nan yon Lè Sen nan St. Thomas ak St. Anne, Voluntown pou lapriyè pou vokasyon nan lavi prèt ak konsakre.",
-          "details": "Lè Sen a 6:00 nan aswè pou moun ki jwenn apèl nan lavi prèt oswa lavi konsakre ak moun kap aplike nan Dyosèz la."
-        },
-        "pt": {
-          "title": "Hora Santa Eucarística pelas Vocações em St. Thomas e St. Anne",
-          "summary": "Em 11 de dezembro de 2026, participe de uma Hora Santa em St. Thomas e St. Anne, Voluntown para orar pelas vocações ao sacerdócio e vida consagrada.",
-          "details": "Hora Santa às 18h para aqueles chamados ao sacerdócio ou vida consagrada e em processo de inscrição na Diocese."
-        }
-      }
-    },
-    {
-      "id": "74ab7164-06c8-4800-bd12-2f9a4207d2a8",
-      "kind": "event",
-      "publish_at": "2026-12-06T09:14:08.707703-05:00",
-      "expires_at": "2026-12-11T19:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Eucharistic Holy Hour for Vocations Dec 11",
-          "summary": "Pray for priestly and consecrated religious vocations at St. Thomas & St. Anne, Voluntown on Dec 11, 6:00 p.m. All invited.",
-          "details": "Dec 11, 2026, 6 p.m., St. Thomas and St. Anne, Voluntown."
-        },
-        "es": {
-          "title": "Hora Santa Eucarística por Vocaciones 11 Dic",
-          "summary": "Ore por vocaciones sacerdotales y religiosas el 11 de diciembre a las 6 p.m. en San Thomas y Santa Ana, Voluntown. Todos invitados.",
-          "details": "11 de diciembre de 2026, 6 p.m., San Thomas y Santa Ana, Voluntown."
-        },
-        "ht": {
-          "title": "Lè Sakre Ekaristik pou Vokasyon 11 Desanm",
-          "summary": "Lapriyè pou vokasyon legliz ak relijye nan St. Thomas ak St. Anne, Voluntown, 11 desanm 6:00 p.m. Tout moun envite.",
-          "details": "11 desanm 2026, 6 p.m., St. Thomas ak St. Anne, Voluntown."
-        },
-        "pt": {
-          "title": "Hora Santa Eucarística para Vocações 11 Dez",
-          "summary": "Ore por vocações sacerdotais e religiosas em St. Thomas & St. Anne, Voluntown, 11 Dez, 18h. Todos convidados.",
-          "details": "11 de dezembro de 2026, 18h, St. Thomas e St. Anne, Voluntown."
         }
       }
     },
