@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T09:35:31.395277-05:00",
+  "updated_at": "2026-12-13T09:33:52.607121-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -183,66 +183,6 @@
       }
     },
     {
-      "id": "96fc0404-f7cb-45db-98c5-4187ec13c265",
-      "kind": "event",
-      "publish_at": "2026-12-06T09:14:08.707672-05:00",
-      "expires_at": "2026-12-12T22:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Our Lady of Guadalupe Celebration Dec 12",
-          "summary": "Join celebration at Cathedral of St. Patrick, Dec 12, 6:30 p.m. Rosary & Confessions; 7:00 p.m. bilingual Holy Mass with Principal Celebrant Bishop Richard F. Reha.",
-          "details": "Dec 12, 2026, Cathedral of St. Patrick, 201 Broadway, Norwich, CT."
-        },
-        "es": {
-          "title": "Celebración de Nuestra Señora de Guadalupe 12 Dic",
-          "summary": "Únase a la celebración en la Catedral de San Patricio, 12 de diciembre, 6:30 p.m. Rosario y confesiones; 7:00 p.m. Misa bilingüe con obispo Reha.",
-          "details": "12 de diciembre de 2026, Catedral de San Patricio, 201 Broadway, Norwich, CT."
-        },
-        "ht": {
-          "title": "Selebrasyon Our Lady of Guadalupe 12 Desanm",
-          "summary": "Vini nan katedral St. Patrick, 12 desanm 6:30 p.m. Wòzari ak konfès; 7:00 p.m. Mès bileng ak Evèk Reha.",
-          "details": "12 desanm 2026, Katedral St. Patrick, 201 Broadway, Norwich, CT."
-        },
-        "pt": {
-          "title": "Celebração de Nossa Senhora de Guadalupe 12 Dez",
-          "summary": "Participe em celebração na Catedral de St. Patrick, 12 de dezembro, 18h30 Rosário e Confissões; 19h Missa bilingue com bispo Reha.",
-          "details": "12 de dezembro de 2026, Catedral de St. Patrick, 201 Broadway, Norwich, CT."
-        }
-      }
-    },
-    {
-      "id": "db1a8ffb-9fc5-4085-9567-17a28f5e14f6",
-      "kind": "event",
-      "publish_at": "2026-12-05T22:09:50.566379-05:00",
-      "expires_at": "2026-12-12T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Our Lady of Guadalupe Celebration at Cathedral of St. Patrick",
-          "summary": "On Dec 12, 2026, join the bilingual Mass and rosary at Cathedral of St. Patrick in Norwich, CT honoring Our Lady of Guadalupe.",
-          "details": "6:30 PM Rosary and Confessions; 7:00 PM Bilingual Holy Mass; led by Bishop Richard F. Reidy."
-        },
-        "es": {
-          "title": "Celebración de Nuestra Señora de Guadalupe en la Catedral de St. Patrick",
-          "summary": "El 12 de diciembre de 2026, participe en la Misa bilingüe y rosario en la Catedral de St. Patrick en Norwich, CT en honor a Nuestra Señora de Guadalupe.",
-          "details": "6:30 PM Rosario y Confesiones; 7:00 PM Misa Bilingüe; presidida por el Obispo Richard F. Reidy."
-        },
-        "ht": {
-          "title": "Selebrasyon Our Lady of Guadalupe nan Katedral St. Patrick",
-          "summary": "Nan 12 desanm 2026, vini nan Mès bileng ak rozè nan Katedral St. Patrick nan Norwich, CT pou onore Our Lady of Guadalupe.",
-          "details": "6:30 PM Wozè ak Konfesyon; 7:00 PM Mès Bilenj; prete pa Evèk Richard F. Reidy."
-        },
-        "pt": {
-          "title": "Celebração de Nossa Senhora de Guadalupe na Catedral de St. Patrick",
-          "summary": "Em 12 de dezembro de 2026, participe da Missa bilíngue e rosário na Catedral de St. Patrick em Norwich, CT em homenagem a Nossa Senhora de Guadalupe.",
-          "details": "18h30 Terço e Confissões; 19h00 Missa Bilíngue; celebrante principal Bispo Richard F. Reidy."
-        }
-      }
-    },
-    {
       "id": "2988fe73-eb16-4b3b-a53a-a2c6d8d4be89",
       "kind": "event",
       "publish_at": "2026-12-06T09:14:08.707514-05:00",
@@ -269,96 +209,6 @@
           "title": "Adoração Eucarística em Santos Pedro e Paulo 15 Dez",
           "summary": "Participe para oração silenciosa e reflexão com Adoração Eucarística, terça, 15 de dezembro, 11:00 h, na Igreja Santos Pedro e Paulo.",
           "details": "Data: 15 de dezembro de 2026, 11h, Igreja Santos Pedro e Paulo."
-        }
-      }
-    },
-    {
-      "id": "18b34d44-560c-4f3a-b4dd-9ea5e72b7f8e",
-      "kind": "announcement",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-13T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Annual Catholic Appeal Donation Update",
-          "summary": "As of November 2026, SS Peter & Paul Parish donated $20,053.50 (81.19% of goal) and St. Mary Parish donated $13,671 (91.71% of goal). Donations accepted until Dec 31.",
-          "details": "Parishioners encouraged to donate to the 2026 Annual Catholic Appeal before December 31."
-        },
-        "es": {
-          "title": "Actualización de Donaciones a la Campaña Católica Anual",
-          "summary": "En noviembre 2026, la parroquia SS Peter & Paul donó $20,053.50 (81.19% de la meta) y St. Mary donó $13,671 (91.71%). Se aceptan donaciones hasta el 31 de diciembre.",
-          "details": "Se anima a los feligreses a donar a la Campaña Católica Anual 2026 antes del 31 de diciembre."
-        },
-        "ht": {
-          "title": "Mizajou sou Don Apèl Katolik Anyèl",
-          "summary": "Kòm novanm 2026, pawas SS Peter & Paul bay $20,053.50 (81.19% nan objektif) ak St. Mary bay $13,671 (91.71%). Donasyon aksepte jiska 31 desanm.",
-          "details": "Pawasyen envite bay nan Apèl Katolik Anyèl 2026 anvan 31 desanm."
-        },
-        "pt": {
-          "title": "Atualização das Doações ao Apelo Católico Anual",
-          "summary": "Até novembro de 2026, a paróquia SS Peter & Paul doou $20.053,50 (81,19% da meta) e a St. Mary doou $13.671 (91,71%). Doações aceitas até 31 de dezembro.",
-          "details": "Paroquianos são incentivados a doar ao Apelo Católico Anual 2026 até 31 de dezembro."
-        }
-      }
-    },
-    {
-      "id": "24f36d5b-caba-4441-b5c2-e2057c2f487e",
-      "kind": "announcement",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-13T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "2026 Annual Catholic Appeal Campaign Ongoing at St. Mary",
-          "summary": "As of November 4, 2026, 91.71% of the St. Mary Parish goal has been reached. Donations accepted through December 31, 2026.",
-          "details": "Encouragement to donate to the ACA campaign ending December 31, 2026."
-        },
-        "es": {
-          "title": "Campaña Continua de la Apelación Católica Anual 2026 en St. Mary",
-          "summary": "Al 4 de noviembre de 2026, se ha alcanzado el 91.71% de la meta de la parroquia St. Mary. Donaciones aceptadas hasta el 31 de diciembre de 2026.",
-          "details": "Invitación a donar a la campaña ACA que finaliza el 31 de diciembre de 2026."
-        },
-        "ht": {
-          "title": "Kanpay Apèl Katolik Anyèl 2026 ap Kontinye nan St. Mary",
-          "summary": "Depi 4 Novanm 2026, 91.71% nan objektif pawas St. Mary te reyalize. Donasyon aksepte jiska 31 desanm 2026.",
-          "details": "Envitasyon pou bay nan kanpay ACA ki ap fini 31 desanm 2026."
-        },
-        "pt": {
-          "title": "Campanha do Apelo Católico Anual 2026 em Andamento na St. Mary",
-          "summary": "Em 4 de novembro de 2026, 91,71% da meta da paróquia St. Mary foi alcançada. Doações aceitas até 31 de dezembro de 2026.",
-          "details": "Incentivo para doar na campanha ACA que termina em 31 de dezembro de 2026."
-        }
-      }
-    },
-    {
-      "id": "97aa22a0-3c78-4a4c-83cd-329dd5140f1e",
-      "kind": "announcement",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-13T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "2026 Annual Catholic Appeal Campaign Ongoing at SS Peter & Paul",
-          "summary": "As of October 9, 2026, 81.19% of the SS Peter & Paul Parish goal has been reached. Donations accepted through December 31, 2026.",
-          "details": "Encouragement to donate to the ACA campaign ending December 31, 2026."
-        },
-        "es": {
-          "title": "Campaña Continua de la Apelación Católica Anual 2026 en SS Peter & Paul",
-          "summary": "Al 9 de octubre de 2026, se ha alcanzado el 81.19% de la meta de la parroquia SS Peter & Paul. Donaciones aceptadas hasta el 31 de diciembre de 2026.",
-          "details": "Invitación a donar a la campaña ACA que finaliza el 31 de diciembre de 2026."
-        },
-        "ht": {
-          "title": "Kanpay Apèl Katolik Anyèl 2026 ap Kontinye nan SS Peter & Paul",
-          "summary": "Depi 9 Oktòb 2026, 81.19% nan objektif pawas SS Peter & Paul te reyalize. Donasyon aksepte jiska 31 desanm 2026.",
-          "details": "Envitasyon pou bay nan kanpay ACA ki ap fini 31 desanm 2026."
-        },
-        "pt": {
-          "title": "Campanha do Apelo Católico Anual 2026 em Andamento na SS Peter & Paul",
-          "summary": "Em 9 de outubro de 2026, 81,19% da meta da paróquia SS Peter & Paul foi alcançada. Doações aceitas até 31 de dezembro de 2026.",
-          "details": "Incentivo para doar na campanha ACA que termina em 31 de dezembro de 2026."
         }
       }
     }
