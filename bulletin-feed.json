@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-16T09:05:10.545456-05:00",
+  "updated_at": "2026-12-16T15:37:40.872354-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -179,6 +179,336 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
+        }
+      }
+    },
+    {
+      "id": "bd81c3d3-1d30-45da-845b-577c7799acb1",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833535-05:00",
+      "expires_at": "2026-12-24T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "Christmas Eve Mass St Mary",
+          "summary": "Christmas Eve Mass with Hispanic and Haitian communities on Dec 24 at 7:00 p.m. at St. Mary Church.",
+          "details": "Thursday, Dec 24, 7:00 p.m. at St. Mary Church"
+        },
+        "es": {
+          "title": "Misa de Nochebuena en Santa María",
+          "summary": "Misa de Nochebuena con comunidades hispana y haitiana, 24 de diciembre, 7:00 p.m. en Santa María.",
+          "details": "Jueves, 24 de diciembre, 7:00 p.m. en Santa María"
+        },
+        "ht": {
+          "title": "Mès Lavèy Nwèl Legliz Sent Mari",
+          "summary": "Mès Lavèy Nwèl ansanm ak kominote panyòl ak ayisyen 24 desanm 7:00 p.m. nan Legliz Sent Mari",
+          "details": "Jedi 24 Desanm, 7:00 p.m. nan Legliz Sent Mari"
+        },
+        "pt": {
+          "title": "Missa da Véspera de Natal em Santa Maria",
+          "summary": "Missa da Véspera de Natal com comunidades hispânica e haitiana em 24 de dezembro às 19h00 em Santa Maria.",
+          "details": "Quinta-feira, 24 de dezembro, 19h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "d8aa01e8-7368-4413-a13a-34d47a811688",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833443-05:00",
+      "expires_at": "2026-12-24T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Christmas Eve Mass Sts Peter and Paul",
+          "summary": "Mass celebrating the Nativity of The Lord on December 24 at Sts. Peter and Paul Church, 4:00 p.m.",
+          "details": "Thursday, Dec 24, 4:00 p.m. at Sts. Peter and Paul Church"
+        },
+        "es": {
+          "title": "Misa de Nochebuena en Sts. Pedro y Pablo",
+          "summary": "Misa celebrando la Natividad del Señor el 24 de diciembre en la iglesia Sts. Pedro y Pablo a las 4:00 p.m.",
+          "details": "Jueves, 24 de diciembre, 4:00 p.m. en la iglesia Sts. Pedro y Pablo"
+        },
+        "ht": {
+          "title": "Mès Nwèl Lakay Sts Peter and Paul",
+          "summary": "Mès ki selebre Nativite Seyè a 24 desanm nan Legliz Sts Peter and Paul a 4:00 p.m.",
+          "details": "Jedi 24 Desanm, 4:00 p.m. nan Legliz Sts Peter and Paul"
+        },
+        "pt": {
+          "title": "Missa da Véspera de Natal em Sts Pedro e Paulo",
+          "summary": "Missa celebrando o Nascimento do Senhor em 24 de dezembro na Igreja Sts. Pedro e Paulo às 16h00.",
+          "details": "Quinta-feira, 24 de dezembro, 16h00 na Igreja Sts. Pedro e Paulo"
+        }
+      }
+    },
+    {
+      "id": "0b9d452a-7123-457f-b1fd-b0a40f00698e",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833500-05:00",
+      "expires_at": "2026-12-25T11:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Christmas Day Mass Sts Peter and Paul",
+          "summary": "Mass celebrating Christmas Day at Sts. Peter and Paul Church on December 25 at 8:30 a.m.",
+          "details": "Friday, Dec 25, 8:30 a.m. at Sts. Peter and Paul Church"
+        },
+        "es": {
+          "title": "Misa del Día de Navidad en Sts. Pedro y Pablo",
+          "summary": "Misa celebrando el Día de Navidad en la iglesia Sts. Pedro y Pablo el 25 de diciembre a las 8:30 a.m.",
+          "details": "Viernes, 25 de diciembre, 8:30 a.m. en la iglesia Sts. Pedro y Pablo"
+        },
+        "ht": {
+          "title": "Mès Jou Nwèl lakay Sts Peter and Paul",
+          "summary": "Mès k ap selebre Jou Nwèl nan Legliz Sts Peter and Paul 25 desanm a 8:30 a.m.",
+          "details": "Vandredi 25 Desanm, 8:30 a.m. nan Legliz Sts Peter and Paul"
+        },
+        "pt": {
+          "title": "Missa do Dia de Natal em Sts Pedro e Paulo",
+          "summary": "Missa celebrando o Dia de Natal na Igreja Sts. Pedro e Paulo em 25 de dezembro às 8h30.",
+          "details": "Sexta-feira, 25 de dezembro, 8h30 na Igreja Sts. Pedro e Paulo"
+        }
+      }
+    },
+    {
+      "id": "4ca4df62-05ad-4b6c-bf04-7cd3bfa1dcfa",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833543-05:00",
+      "expires_at": "2026-12-25T11:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "Christmas Day Mass St Mary",
+          "summary": "Bilingual Christmas Day Mass (Spanish & Haitian Creole) at 10:00 a.m. at St. Mary Church on Dec 25.",
+          "details": "Friday, Dec 25, 10:00 a.m. at St. Mary Church"
+        },
+        "es": {
+          "title": "Misa de Navidad en Santa María",
+          "summary": "Misa bilingüe de Navidad (español y criollo haitiano) a las 10:00 a.m. el 25 de diciembre en Santa María.",
+          "details": "Viernes, 25 de diciembre, 10:00 a.m. en Santa María"
+        },
+        "ht": {
+          "title": "Mès Jou Nwèl Legliz Sent Mari",
+          "summary": "Mès Biling Panyòl ak Kreyòl ayisyen 25 desanm a 10:00 a.m. nan Legliz Sent Mari",
+          "details": "Vandredi 25 Desanm, 10:00 a.m. nan Legliz Sent Mari"
+        },
+        "pt": {
+          "title": "Missa de Natal em Santa Maria",
+          "summary": "Missa bilíngue de Natal (espanhol e crioulo haitiano) às 10h00 em Santa Maria em 25 de dezembro.",
+          "details": "Sexta-feira, 25 de dezembro, 10h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "08d9bea8-e3ef-47a3-ae87-20bf7f51dcd1",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833552-05:00",
+      "expires_at": "2026-12-31T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "New Year's Eve Mass St Mary",
+          "summary": "New Year's Eve Mass with Hispanic and Haitian communities on Dec 31 at 7:00 p.m. at St. Mary Church.",
+          "details": "Thursday, Dec 31, 7:00 p.m. at St. Mary Church"
+        },
+        "es": {
+          "title": "Misa de Nochevieja en Santa María",
+          "summary": "Misa de Nochevieja con comunidades hispana y haitiana, 31 de diciembre, 7:00 p.m. en Santa María.",
+          "details": "Jueves, 31 de diciembre, 7:00 p.m. en Santa María"
+        },
+        "ht": {
+          "title": "Mès Aswè Nouvèl Ane Legliz Sent Mari",
+          "summary": "Mès Aswè Nouvèl Ane ansanm ak kominote panyòl ak ayisyen 31 desanm 7:00 p.m. nan Legliz Sent Mari",
+          "details": "Jedi 31 Desanm, 7:00 p.m. nan Legliz Sent Mari"
+        },
+        "pt": {
+          "title": "Missa da Véspera de Ano Novo em Santa Maria",
+          "summary": "Missa da Véspera de Ano Novo com comunidades hispânica e haitiana em 31 de dezembro às 19h00 em Santa Maria.",
+          "details": "Quinta-feira, 31 de dezembro, 19h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "41f422e5-9a5d-40fc-be06-e8b5c79a6c76",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833513-05:00",
+      "expires_at": "2026-12-31T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "New Year's Eve Mass Sts Peter and Paul",
+          "summary": "Mass on New Year's Eve, December 31 at 4:00 p.m. at Sts. Peter and Paul Church.",
+          "details": "Thursday, Dec 31, 4:00 p.m. at Sts. Peter and Paul Church"
+        },
+        "es": {
+          "title": "Misa de Nochevieja en Sts. Pedro y Pablo",
+          "summary": "Misa en Nochevieja, 31 de diciembre a las 4:00 p.m. en la iglesia Sts. Pedro y Pablo.",
+          "details": "Jueves, 31 de diciembre, 4:00 p.m. en la iglesia Sts. Pedro y Pablo"
+        },
+        "ht": {
+          "title": "Mès Aswè Nouvèl Ane Sts Peter and Paul",
+          "summary": "Mès Aswè Nouvèl Ane 31 desanm a 4:00 p.m. nan Legliz Sts Peter and Paul",
+          "details": "Jedi 31 Desanm, 4:00 p.m. nan Legliz Sts Peter and Paul"
+        },
+        "pt": {
+          "title": "Missa da Véspera de Ano Novo em Sts Pedro e Paulo",
+          "summary": "Missa na véspera de Ano Novo, 31 de dezembro às 16h00 na Igreja Sts. Pedro e Paulo.",
+          "details": "Quinta-feira, 31 de dezembro, 16h00 na Igreja Sts. Pedro e Paulo"
+        }
+      }
+    },
+    {
+      "id": "32555b29-0207-414c-a168-0ef4912c60eb",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833522-05:00",
+      "expires_at": "2027-01-01T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "New Year's Day Mass Sts Peter and Paul",
+          "summary": "Mass on New Year's Day, January 1 at 8:30 a.m. at Sts. Peter and Paul Church.",
+          "details": "Friday, Jan 1, 8:30 a.m. at Sts. Peter and Paul Church"
+        },
+        "es": {
+          "title": "Misa de Año Nuevo en Sts. Pedro y Pablo",
+          "summary": "Misa el día de Año Nuevo, 1 de enero a las 8:30 a.m. en la iglesia Sts. Pedro y Pablo.",
+          "details": "Viernes, 1 de enero, 8:30 a.m. en la iglesia Sts. Pedro y Pablo"
+        },
+        "ht": {
+          "title": "Mès Jou Nouvèl Ane Sts Peter and Paul",
+          "summary": "Mès Jou Nouvèl Ane 1ye janvye a 8:30 a.m. nan Legliz Sts Peter and Paul",
+          "details": "Vandredi 1ye Janvye, 8:30 a.m. nan Legliz Sts Peter and Paul"
+        },
+        "pt": {
+          "title": "Missa do Dia de Ano Novo em Sts Pedro e Paulo",
+          "summary": "Missa no dia de Ano Novo, 1 de janeiro às 8h30 na Igreja Sts. Pedro e Paulo.",
+          "details": "Sexta-feira, 1 de janeiro, 8h30 na Igreja Sts. Pedro e Paulo"
+        }
+      }
+    },
+    {
+      "id": "a3349390-f00d-429a-b16b-3b3dd620b3ef",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833561-05:00",
+      "expires_at": "2027-01-01T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "New Year's Day Mass St Mary",
+          "summary": "New Year's Day Mass with Hispanic and Haitian communities on Jan 1 at 10:00 a.m. at St. Mary Church.",
+          "details": "Friday, Jan 1, 10:00 a.m. at St. Mary Church"
+        },
+        "es": {
+          "title": "Misa de Año Nuevo en Santa María",
+          "summary": "Misa de Año Nuevo con comunidades hispana y haitiana, 1 de enero, 10:00 a.m. en Santa María.",
+          "details": "Viernes, 1 de enero, 10:00 a.m. en Santa María"
+        },
+        "ht": {
+          "title": "Mès Jou Nouvèl Ane Legliz Sent Mari",
+          "summary": "Mès Jou Nouvèl Ane ansanm ak kominote panyòl ak ayisyen 1ye janvye 10:00 a.m. nan Legliz Sent Mari",
+          "details": "Vandredi 1ye Janvye, 10:00 a.m. nan Legliz Sent Mari"
+        },
+        "pt": {
+          "title": "Missa de Ano Novo em Santa Maria",
+          "summary": "Missa de Ano Novo com comunidades hispânica e haitiana em 1 de janeiro às 10h00 em Santa Maria.",
+          "details": "Sexta-feira, 1 de janeiro, 10h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "ae83cf22-a687-4e1b-b005-88ed5b00ca47",
+      "kind": "event",
+      "publish_at": "2026-12-16T15:37:40.833570-05:00",
+      "expires_at": "2027-01-03T23:59:59-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "Epiphany Mass St Mary",
+          "summary": "Solemnity of the Epiphany Mass with Hispanic and Haitian communities on January 3 at 10:00 a.m. at St. Mary Church.",
+          "details": "Sunday, Jan 3, 10:00 a.m. at St. Mary Church"
+        },
+        "es": {
+          "title": "Misa de Epifanía en Santa María",
+          "summary": "Solemnidad de la Epifanía con comunidades hispana y haitiana, 3 de enero a las 10:00 a.m. en Santa María.",
+          "details": "Domingo, 3 de enero, 10:00 a.m. en Santa María"
+        },
+        "ht": {
+          "title": "Mès Epifani Legliz Sent Mari",
+          "summary": "Lwazyon Epifani ansanm ak kominote panyòl ak ayisyen 3 janvye 10:00 a.m. nan Legliz Sent Mari",
+          "details": "Dimanch 3 Janvye, 10:00 a.m. nan Legliz Sent Mari"
+        },
+        "pt": {
+          "title": "Missa da Epifania em Santa Maria",
+          "summary": "Solenidade da Epifania com comunidades hispânica e haitiana em 3 de janeiro às 10h00 em Santa Maria.",
+          "details": "Domingo, 3 de janeiro, 10h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "8317a602-7fef-42b6-ac59-dc6f1074444e",
+      "kind": "announcement",
+      "publish_at": "2026-12-06T00:00:00-05:00",
+      "expires_at": "2026-12-20T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Giving Tree Christmas Charity",
+          "summary": "St. Mary’s parish supports Catholic Charities, St. Vincent de Paul, Bethlehem Hospital, and Seminarians this Christmas.",
+          "details": "Giving Tree collects gifts for local charities expressing gratitude to God."
+        },
+        "es": {
+          "title": "Campaña Navideña del Árbol de la Generosidad",
+          "summary": "La parroquia de Santa María apoya a Caridad Católica, San Vicente de Paúl, Hospital de Belén y seminaristas esta Navidad.",
+          "details": "El Árbol de la Generosidad recoge regalos para caridades locales en gratitud a Dios."
+        },
+        "ht": {
+          "title": "Kanpay Pyebwa Jenerozite Nwèl 2026",
+          "summary": "Pawas Sent Mari ap sipòte Charite Katolik, St. Vincent de Paul, Lopital Betleyèm, ak Seminaris pou Nwèl sa a.",
+          "details": "Pyebwa Jenerozite kolekte kado pou charite lokal kòm yon egzèsis rekonesans pou Bondye."
+        },
+        "pt": {
+          "title": "Campanha Natalina da Árvore da Generosidade",
+          "summary": "A paróquia de Santa Maria apoia Caridades Católicas, St. Vincent de Paul, Hospital de Belém e Seminaristas neste Natal.",
+          "details": "A Árvore da Generosidade coleta presentes para caridades locais em gratidão a Deus."
+        }
+      }
+    },
+    {
+      "id": "fc6e6f2f-e943-4143-81b0-77c31fa3f73e",
+      "kind": "announcement",
+      "publish_at": "2026-12-06T00:00:00-05:00",
+      "expires_at": "2026-12-20T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
+      "page": 5,
+      "translations": {
+        "en": {
+          "title": "Giving Tree Christmas Charity SS Peter & Paul",
+          "summary": "SS Peter & Paul parish supports Veterans, Salvation Army New London, Norwich Police, and Seminarians this Christmas.",
+          "details": "Giving Tree collects gifts for local charities expressing gratitude to God."
+        },
+        "es": {
+          "title": "Campaña Navideña del Árbol de la Generosidad SS Pedro y Pablo",
+          "summary": "La parroquia San Pedro y San Pablo apoya a Veteranos, Ejército de Salvación de New London, Policía de Norwich y seminaristas esta Navidad.",
+          "details": "El Árbol de la Generosidad recoge regalos para caridades locales en gratitud a Dios."
+        },
+        "ht": {
+          "title": "Kanpay Pyebwa Jenerozite Nwèl SS Peter & Paul",
+          "summary": "Pawas SS Peter & Paul ap sipòte Veteren, Salvation Army New London, Polis Norwich, ak Seminaris pou Nwèl sa a.",
+          "details": "Pyebwa Jenerozite kolekte kado pou charite lokal kòm yon egzèsis rekonesans pou Bondye."
+        },
+        "pt": {
+          "title": "Campanha Natalina da Árvore da Generosidade SS Pedro e Paulo",
+          "summary": "A paróquia SS Pedro e Paulo apoia Veteranos, Exército de Salvação de New London, Polícia de Norwich e Seminaristas neste Natal.",
+          "details": "A Árvore da Generosidade coleta presentes para caridades locais em gratidão a Deus."
         }
       }
     }
