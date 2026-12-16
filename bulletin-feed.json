@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-15T09:59:05.247092-05:00",
+  "updated_at": "2026-12-16T09:05:10.545456-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -179,36 +179,6 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
-        }
-      }
-    },
-    {
-      "id": "2988fe73-eb16-4b3b-a53a-a2c6d8d4be89",
-      "kind": "event",
-      "publish_at": "2026-12-06T09:14:08.707514-05:00",
-      "expires_at": "2026-12-15T12:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261213B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "Eucharistic Adoration at Sts Peter & Paul Dec 15",
-          "summary": "Join for quiet prayer and reflection with Eucharistic Adoration, Tuesday, Dec 15, 11:00 a.m. at Sts. Peter & Paul Church. Fraternal gathering follows.",
-          "details": "Date: Dec 15, 2026, 11 a.m., Sts. Peter & Paul Church."
-        },
-        "es": {
-          "title": "Adoración Eucarística en Santos Pedro y Pablo 15 Dic",
-          "summary": "Únase para oración en silencio y reflexión con Adoración Eucarística, martes 15 de diciembre, 11:00 a.m. en la Iglesia Santos Pedro y Pablo.",
-          "details": "Fecha: 15 de diciembre de 2026, 11 a.m., Iglesia Santos Pedro y Pablo."
-        },
-        "ht": {
-          "title": "Adorasyon Ekaristik Legliz Sen Pyè ak Sen Pòl 15 Des",
-          "summary": "Vini pou lapriyè trankil ak refleksyon ak Adorasyon Ekaristik, madi 15 desanm, 11:00 a.m., nan Legliz Sen Pyè ak Sen Pòl.",
-          "details": "Dat: 15 desanm 2026, 11 a.m., Legliz Sen Pyè ak Sen Pòl."
-        },
-        "pt": {
-          "title": "Adoração Eucarística em Santos Pedro e Paulo 15 Dez",
-          "summary": "Participe para oração silenciosa e reflexão com Adoração Eucarística, terça, 15 de dezembro, 11:00 h, na Igreja Santos Pedro e Paulo.",
-          "details": "Data: 15 de dezembro de 2026, 11h, Igreja Santos Pedro e Paulo."
         }
       }
     }
