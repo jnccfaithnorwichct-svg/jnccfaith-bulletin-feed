@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-19T08:47:26.654847-05:00",
+  "updated_at": "2026-12-20T08:59:35.206617-05:00",
   "items": [
     {
       "id": "bdcecacc-6406-4787-a02a-004bf22b63fe",
@@ -423,6 +423,36 @@
       }
     },
     {
+      "id": "1df95114-86b1-4001-a07d-e097a3dd4e2d",
+      "kind": "event",
+      "publish_at": "2026-12-20T08:59:35.196085-05:00",
+      "expires_at": "2027-01-04T00:00:00-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20261227B.pdf",
+      "page": 2,
+      "translations": {
+        "en": {
+          "title": "Three Kings Day Celebration at St. Mary's",
+          "summary": "Join St. Mary’s Church for the traditional Three Kings celebration on January 3, 2027, featuring Rosca de Reyes and family gatherings.",
+          "details": "At St. Mary, 70 Central Ave, Norwich on Jan 3. Traditional Rosca de Reyes and family celebration."
+        },
+        "es": {
+          "title": "Celebración del Día de los Reyes Magos en St. Mary",
+          "summary": "Únase a la Iglesia St. Mary para la celebración tradicional de los Reyes Magos el 3 de enero de 2027, con Rosca de Reyes y reuniones familiares.",
+          "details": "En St. Mary, 70 Central Ave, Norwich, el 3 de enero. Rosca de Reyes y celebración familiar tradicional."
+        },
+        "ht": {
+          "title": "Selebrasyon Jou Twa Wa yo nan St. Mary",
+          "summary": "Relekte nan Legliz St. Mary pou selebrasyon tradisyonèl Jou Twa Wa yo 3 janvye 2027, ak Rosca de Reyes ak rasanbleman fanmi.",
+          "details": "Nan St. Mary, 70 Central Ave, Norwich 3 janvye. Rosca de Reyes ak selebrasyon fanmi tradisyonèl."
+        },
+        "pt": {
+          "title": "Celebração do Dia de Reis na St. Mary",
+          "summary": "Participe da celebração tradicional do Dia de Reis na Igreja St. Mary em 3 de janeiro de 2027, com Rosca de Reyes e encontros familiares.",
+          "details": "Na St. Mary, 70 Central Ave, Norwich em 3 de janeiro. Rosca de Reyes e celebração familiar tradicional."
+        }
+      }
+    },
+    {
       "id": "ae83cf22-a687-4e1b-b005-88ed5b00ca47",
       "kind": "event",
       "publish_at": "2026-12-16T15:37:40.833570-05:00",
@@ -449,66 +479,6 @@
           "title": "Missa da Epifania em Santa Maria",
           "summary": "Solenidade da Epifania com comunidades hispânica e haitiana em 3 de janeiro às 10h00 em Santa Maria.",
           "details": "Domingo, 3 de janeiro, 10h00 em Santa Maria"
-        }
-      }
-    },
-    {
-      "id": "8317a602-7fef-42b6-ac59-dc6f1074444e",
-      "kind": "announcement",
-      "publish_at": "2026-12-06T00:00:00-05:00",
-      "expires_at": "2026-12-20T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "Giving Tree Christmas Charity",
-          "summary": "St. Mary’s parish supports Catholic Charities, St. Vincent de Paul, Bethlehem Hospital, and Seminarians this Christmas.",
-          "details": "Giving Tree collects gifts for local charities expressing gratitude to God."
-        },
-        "es": {
-          "title": "Campaña Navideña del Árbol de la Generosidad",
-          "summary": "La parroquia de Santa María apoya a Caridad Católica, San Vicente de Paúl, Hospital de Belén y seminaristas esta Navidad.",
-          "details": "El Árbol de la Generosidad recoge regalos para caridades locales en gratitud a Dios."
-        },
-        "ht": {
-          "title": "Kanpay Pyebwa Jenerozite Nwèl 2026",
-          "summary": "Pawas Sent Mari ap sipòte Charite Katolik, St. Vincent de Paul, Lopital Betleyèm, ak Seminaris pou Nwèl sa a.",
-          "details": "Pyebwa Jenerozite kolekte kado pou charite lokal kòm yon egzèsis rekonesans pou Bondye."
-        },
-        "pt": {
-          "title": "Campanha Natalina da Árvore da Generosidade",
-          "summary": "A paróquia de Santa Maria apoia Caridades Católicas, St. Vincent de Paul, Hospital de Belém e Seminaristas neste Natal.",
-          "details": "A Árvore da Generosidade coleta presentes para caridades locais em gratidão a Deus."
-        }
-      }
-    },
-    {
-      "id": "fc6e6f2f-e943-4143-81b0-77c31fa3f73e",
-      "kind": "announcement",
-      "publish_at": "2026-12-06T00:00:00-05:00",
-      "expires_at": "2026-12-20T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261206B.pdf",
-      "page": 5,
-      "translations": {
-        "en": {
-          "title": "Giving Tree Christmas Charity SS Peter & Paul",
-          "summary": "SS Peter & Paul parish supports Veterans, Salvation Army New London, Norwich Police, and Seminarians this Christmas.",
-          "details": "Giving Tree collects gifts for local charities expressing gratitude to God."
-        },
-        "es": {
-          "title": "Campaña Navideña del Árbol de la Generosidad SS Pedro y Pablo",
-          "summary": "La parroquia San Pedro y San Pablo apoya a Veteranos, Ejército de Salvación de New London, Policía de Norwich y seminaristas esta Navidad.",
-          "details": "El Árbol de la Generosidad recoge regalos para caridades locales en gratitud a Dios."
-        },
-        "ht": {
-          "title": "Kanpay Pyebwa Jenerozite Nwèl SS Peter & Paul",
-          "summary": "Pawas SS Peter & Paul ap sipòte Veteren, Salvation Army New London, Polis Norwich, ak Seminaris pou Nwèl sa a.",
-          "details": "Pyebwa Jenerozite kolekte kado pou charite lokal kòm yon egzèsis rekonesans pou Bondye."
-        },
-        "pt": {
-          "title": "Campanha Natalina da Árvore da Generosidade SS Pedro e Paulo",
-          "summary": "A paróquia SS Pedro e Paulo apoia Veteranos, Exército de Salvação de New London, Polícia de Norwich e Seminaristas neste Natal.",
-          "details": "A Árvore da Generosidade coleta presentes para caridades locais em gratidão a Deus."
         }
       }
     }
