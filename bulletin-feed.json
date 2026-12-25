@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-24T09:08:47.839816-05:00",
+  "updated_at": "2026-12-25T08:58:52.269375-05:00",
   "items": [
     {
       "id": "53b59989-db95-49eb-bdc7-90cb13ad1984",
@@ -59,66 +59,6 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
-        }
-      }
-    },
-    {
-      "id": "bd81c3d3-1d30-45da-845b-577c7799acb1",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833535-05:00",
-      "expires_at": "2026-12-24T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 3,
-      "translations": {
-        "en": {
-          "title": "Christmas Eve Mass St Mary",
-          "summary": "Christmas Eve Mass with Hispanic and Haitian communities on Dec 24 at 7:00 p.m. at St. Mary Church.",
-          "details": "Thursday, Dec 24, 7:00 p.m. at St. Mary Church"
-        },
-        "es": {
-          "title": "Misa de Nochebuena en Santa María",
-          "summary": "Misa de Nochebuena con comunidades hispana y haitiana, 24 de diciembre, 7:00 p.m. en Santa María.",
-          "details": "Jueves, 24 de diciembre, 7:00 p.m. en Santa María"
-        },
-        "ht": {
-          "title": "Mès Lavèy Nwèl Legliz Sent Mari",
-          "summary": "Mès Lavèy Nwèl ansanm ak kominote panyòl ak ayisyen 24 desanm 7:00 p.m. nan Legliz Sent Mari",
-          "details": "Jedi 24 Desanm, 7:00 p.m. nan Legliz Sent Mari"
-        },
-        "pt": {
-          "title": "Missa da Véspera de Natal em Santa Maria",
-          "summary": "Missa da Véspera de Natal com comunidades hispânica e haitiana em 24 de dezembro às 19h00 em Santa Maria.",
-          "details": "Quinta-feira, 24 de dezembro, 19h00 em Santa Maria"
-        }
-      }
-    },
-    {
-      "id": "d8aa01e8-7368-4413-a13a-34d47a811688",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833443-05:00",
-      "expires_at": "2026-12-24T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "Christmas Eve Mass Sts Peter and Paul",
-          "summary": "Mass celebrating the Nativity of The Lord on December 24 at Sts. Peter and Paul Church, 4:00 p.m.",
-          "details": "Thursday, Dec 24, 4:00 p.m. at Sts. Peter and Paul Church"
-        },
-        "es": {
-          "title": "Misa de Nochebuena en Sts. Pedro y Pablo",
-          "summary": "Misa celebrando la Natividad del Señor el 24 de diciembre en la iglesia Sts. Pedro y Pablo a las 4:00 p.m.",
-          "details": "Jueves, 24 de diciembre, 4:00 p.m. en la iglesia Sts. Pedro y Pablo"
-        },
-        "ht": {
-          "title": "Mès Nwèl Lakay Sts Peter and Paul",
-          "summary": "Mès ki selebre Nativite Seyè a 24 desanm nan Legliz Sts Peter and Paul a 4:00 p.m.",
-          "details": "Jedi 24 Desanm, 4:00 p.m. nan Legliz Sts Peter and Paul"
-        },
-        "pt": {
-          "title": "Missa da Véspera de Natal em Sts Pedro e Paulo",
-          "summary": "Missa celebrando o Nascimento do Senhor em 24 de dezembro na Igreja Sts. Pedro e Paulo às 16h00.",
-          "details": "Quinta-feira, 24 de dezembro, 16h00 na Igreja Sts. Pedro e Paulo"
         }
       }
     },
