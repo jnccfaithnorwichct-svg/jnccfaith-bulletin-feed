@@ -1,37 +1,7 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-25T08:58:52.269375-05:00",
+  "updated_at": "2026-12-26T08:50:44.114887-05:00",
   "items": [
-    {
-      "id": "53b59989-db95-49eb-bdc7-90cb13ad1984",
-      "kind": "event",
-      "publish_at": "2026-11-29T00:00:00-05:00",
-      "expires_at": "2026-12-26T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261129B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "Giving Tree Charity Drive",
-          "summary": "St. Mary and Sts. Peter & Paul parishes invite participation in the Giving Tree charity, providing gifts for neighbors in need during the Christmas season.",
-          "details": "The Giving Tree symbolizes gratitude to God; parishioners are encouraged to support tags representing needs like coats or meals."
-        },
-        "es": {
-          "title": "Campaña de Caridad Árbol de la Generosidad",
-          "summary": "Las parroquias St. Mary y Sts. Peter & Paul invitan a participar en la campaña de caridad Árbol de la Generosidad, brindando regalos a vecinos necesitados en Navidad.",
-          "details": "El Árbol simboliza gratitud a Dios; se anima a los feligreses a apoyar las etiquetas con necesidades como abrigos o comidas."
-        },
-        "ht": {
-          "title": "Kanpay Charite Pyebwa Donasyon",
-          "summary": "Pawasy St. Mary ak Sts. Peter & Paul envite patisipasyon nan Kanpay Pyebwa Donasyon pou bay kado pou vwazen ki nan bezwen nan sezon Nwèl la.",
-          "details": "Pyebwa Donasyon an se yon senbòl gratitid bay Bondye; pawasyen yo ankouraje pou sipòte etikèt ki pote bezwen tankou rad oswa manje."
-        },
-        "pt": {
-          "title": "Campanha de Caridade Árvore da Generosidade",
-          "summary": "As paróquias St. Mary e Sts. Peter & Paul convidam para participar da campanha da Árvore da Generosidade, oferecendo presentes para vizinhos necessitados no Natal.",
-          "details": "A Árvore simboliza gratidão a Deus; os paroquianos são convidados a apoiar as etiquetas representando necessidades como casacos ou refeições."
-        }
-      }
-    },
     {
       "id": "5f426249-b20f-4eba-a8c3-c51fdf653aa5",
       "kind": "event",
@@ -59,66 +29,6 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
-        }
-      }
-    },
-    {
-      "id": "0b9d452a-7123-457f-b1fd-b0a40f00698e",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833500-05:00",
-      "expires_at": "2026-12-25T11:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "Christmas Day Mass Sts Peter and Paul",
-          "summary": "Mass celebrating Christmas Day at Sts. Peter and Paul Church on December 25 at 8:30 a.m.",
-          "details": "Friday, Dec 25, 8:30 a.m. at Sts. Peter and Paul Church"
-        },
-        "es": {
-          "title": "Misa del Día de Navidad en Sts. Pedro y Pablo",
-          "summary": "Misa celebrando el Día de Navidad en la iglesia Sts. Pedro y Pablo el 25 de diciembre a las 8:30 a.m.",
-          "details": "Viernes, 25 de diciembre, 8:30 a.m. en la iglesia Sts. Pedro y Pablo"
-        },
-        "ht": {
-          "title": "Mès Jou Nwèl lakay Sts Peter and Paul",
-          "summary": "Mès k ap selebre Jou Nwèl nan Legliz Sts Peter and Paul 25 desanm a 8:30 a.m.",
-          "details": "Vandredi 25 Desanm, 8:30 a.m. nan Legliz Sts Peter and Paul"
-        },
-        "pt": {
-          "title": "Missa do Dia de Natal em Sts Pedro e Paulo",
-          "summary": "Missa celebrando o Dia de Natal na Igreja Sts. Pedro e Paulo em 25 de dezembro às 8h30.",
-          "details": "Sexta-feira, 25 de dezembro, 8h30 na Igreja Sts. Pedro e Paulo"
-        }
-      }
-    },
-    {
-      "id": "4ca4df62-05ad-4b6c-bf04-7cd3bfa1dcfa",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833543-05:00",
-      "expires_at": "2026-12-25T11:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 3,
-      "translations": {
-        "en": {
-          "title": "Christmas Day Mass St Mary",
-          "summary": "Bilingual Christmas Day Mass (Spanish & Haitian Creole) at 10:00 a.m. at St. Mary Church on Dec 25.",
-          "details": "Friday, Dec 25, 10:00 a.m. at St. Mary Church"
-        },
-        "es": {
-          "title": "Misa de Navidad en Santa María",
-          "summary": "Misa bilingüe de Navidad (español y criollo haitiano) a las 10:00 a.m. el 25 de diciembre en Santa María.",
-          "details": "Viernes, 25 de diciembre, 10:00 a.m. en Santa María"
-        },
-        "ht": {
-          "title": "Mès Jou Nwèl Legliz Sent Mari",
-          "summary": "Mès Biling Panyòl ak Kreyòl ayisyen 25 desanm a 10:00 a.m. nan Legliz Sent Mari",
-          "details": "Vandredi 25 Desanm, 10:00 a.m. nan Legliz Sent Mari"
-        },
-        "pt": {
-          "title": "Missa de Natal em Santa Maria",
-          "summary": "Missa bilíngue de Natal (espanhol e crioulo haitiano) às 10h00 em Santa Maria em 25 de dezembro.",
-          "details": "Sexta-feira, 25 de dezembro, 10h00 em Santa Maria"
         }
       }
     },
