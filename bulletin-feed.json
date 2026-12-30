@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-29T09:08:20.383709-05:00",
+  "updated_at": "2026-12-30T09:08:15.191091-05:00",
   "items": [
     {
       "id": "5f426249-b20f-4eba-a8c3-c51fdf653aa5",
@@ -157,28 +157,28 @@
       "kind": "event",
       "publish_at": "2026-12-20T08:59:35.196085-05:00",
       "expires_at": "2027-01-04T00:00:00-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261227B.pdf",
-      "page": 2,
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20270103B.pdf",
+      "page": 5,
       "translations": {
         "en": {
-          "title": "Three Kings Day Celebration at St. Mary's",
-          "summary": "Join St. Mary’s Church for the traditional Three Kings celebration on January 3, 2027, featuring Rosca de Reyes and family gatherings.",
-          "details": "At St. Mary, 70 Central Ave, Norwich on Jan 3. Traditional Rosca de Reyes and family celebration."
+          "title": "Three Kings Celebration at Saint Mary - January 03",
+          "summary": "Saint Mary’s Church is hosting the traditional Three Kings Celebration on January 3, 2027.",
+          "details": "All are invited to Saint Mary’s Three Kings Celebration on January 3, 2027."
         },
         "es": {
-          "title": "Celebración del Día de los Reyes Magos en St. Mary",
-          "summary": "Únase a la Iglesia St. Mary para la celebración tradicional de los Reyes Magos el 3 de enero de 2027, con Rosca de Reyes y reuniones familiares.",
-          "details": "En St. Mary, 70 Central Ave, Norwich, el 3 de enero. Rosca de Reyes y celebración familiar tradicional."
+          "title": "Celebración de los Reyes Magos en Santa María - 3 de Enero",
+          "summary": "La iglesia de Santa María organiza la tradicional Celebración de los Reyes Magos el 3 de enero de 2027.",
+          "details": "Todos están invitados a la Celebración de los Reyes Magos en Santa María el 3 de enero de 2027."
         },
         "ht": {
-          "title": "Selebrasyon Jou Twa Wa yo nan St. Mary",
-          "summary": "Relekte nan Legliz St. Mary pou selebrasyon tradisyonèl Jou Twa Wa yo 3 janvye 2027, ak Rosca de Reyes ak rasanbleman fanmi.",
-          "details": "Nan St. Mary, 70 Central Ave, Norwich 3 janvye. Rosca de Reyes ak selebrasyon fanmi tradisyonèl."
+          "title": "Selebrasyon Twazyèm Wa nan Sen Mary - 3 Janvye",
+          "summary": "Legliz Sen Mary ap òganize tradisyonèl Selebrasyon Twazyèm Wa a nan dat 3 janvye 2027.",
+          "details": "Tout moun envite nan Selebrasyon Twazyèm Wa Sen Mary a 3 janvye 2027."
         },
         "pt": {
-          "title": "Celebração do Dia de Reis na St. Mary",
-          "summary": "Participe da celebração tradicional do Dia de Reis na Igreja St. Mary em 3 de janeiro de 2027, com Rosca de Reyes e encontros familiares.",
-          "details": "Na St. Mary, 70 Central Ave, Norwich em 3 de janeiro. Rosca de Reyes e celebração familiar tradicional."
+          "title": "Celebração dos Reis Magos em Santa Maria - 03 de Janeiro",
+          "summary": "A igreja Santa Maria está organizando a tradicional Celebração dos Reis Magos em 3 de janeiro de 2027.",
+          "details": "Todos estão convidados para a Celebração dos Reis Magos em Santa Maria no dia 3 de janeiro de 2027."
         }
       }
     },
@@ -209,6 +209,36 @@
           "title": "Missa da Epifania em Santa Maria",
           "summary": "Solenidade da Epifania com comunidades hispânica e haitiana em 3 de janeiro às 10h00 em Santa Maria.",
           "details": "Domingo, 3 de janeiro, 10h00 em Santa Maria"
+        }
+      }
+    },
+    {
+      "id": "d797d024-691a-4df7-8a1e-088a8b3da548",
+      "kind": "announcement",
+      "publish_at": "2026-12-30T09:08:15.167246-05:00",
+      "expires_at": "2027-01-13T09:08:15.167246-05:00",
+      "source": "https://container.parishesonline.com/bulletins/03/0218/20270103B.pdf",
+      "page": 3,
+      "translations": {
+        "en": {
+          "title": "Support for Jozelaine St. Pierre Needed",
+          "summary": "Support Jozelaine St. Pierre during her time of need by donating through sealed envelope or parish website.",
+          "details": "Place donation labeled 'Jozelaine St. Pierre' in collection basket, parish office, or online. Every gift brings hope."
+        },
+        "es": {
+          "title": "Apoyo para Jozelaine St. Pierre Necesario",
+          "summary": "Apoye a Jozelaine St. Pierre en su momento de necesidad donando en un sobre cerrado o en el sitio web de la parroquia.",
+          "details": "Coloque donativo marcado 'Jozelaine St. Pierre' en la cesta, oficina parroquial o en línea. Cada donativo aporta esperanza."
+        },
+        "ht": {
+          "title": "Sipò pou Jozelaine St. Pierre Bezwen",
+          "summary": "Sipòte Jozelaine St. Pierre nan moman difikilte li pa bay don nan yon anvlòp sele oswa sou sit entènèt pawas la.",
+          "details": "Mete don make 'Jozelaine St. Pierre' nan panyen koleksyon an, biwo pawas la oswa sou entènèt. Chak don pote espwa."
+        },
+        "pt": {
+          "title": "Apoio Necessário para Jozelaine St. Pierre",
+          "summary": "Apoie Jozelaine St. Pierre em seu momento de necessidade doando em envelope fechado ou no site da paróquia.",
+          "details": "Coloque a doação identificada 'Jozelaine St. Pierre' na cesta, escritório da paróquia ou online. Cada oferta traz esperança."
         }
       }
     }
