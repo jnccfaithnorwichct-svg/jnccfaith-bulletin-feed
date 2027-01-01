@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-31T09:07:05.255721-05:00",
+  "updated_at": "2027-01-01T09:03:05.708276-05:00",
   "items": [
     {
       "id": "5f426249-b20f-4eba-a8c3-c51fdf653aa5",
@@ -29,66 +29,6 @@
           "title": "Horário de Missas Festivas 2026",
           "summary": "Inclui Imaculada Conceição 8 Dez, Véspera de Natal 24 Dez, Natal 25 Dez, Véspera de Ano Novo 31 Dez e Solenidade de Maria 1 Jan.",
           "details": "Veja página 5 para horários nas igrejas Santos Pedro e Paulo e Santa Maria."
-        }
-      }
-    },
-    {
-      "id": "08d9bea8-e3ef-47a3-ae87-20bf7f51dcd1",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833552-05:00",
-      "expires_at": "2026-12-31T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 3,
-      "translations": {
-        "en": {
-          "title": "New Year's Eve Mass St Mary",
-          "summary": "New Year's Eve Mass with Hispanic and Haitian communities on Dec 31 at 7:00 p.m. at St. Mary Church.",
-          "details": "Thursday, Dec 31, 7:00 p.m. at St. Mary Church"
-        },
-        "es": {
-          "title": "Misa de Nochevieja en Santa María",
-          "summary": "Misa de Nochevieja con comunidades hispana y haitiana, 31 de diciembre, 7:00 p.m. en Santa María.",
-          "details": "Jueves, 31 de diciembre, 7:00 p.m. en Santa María"
-        },
-        "ht": {
-          "title": "Mès Aswè Nouvèl Ane Legliz Sent Mari",
-          "summary": "Mès Aswè Nouvèl Ane ansanm ak kominote panyòl ak ayisyen 31 desanm 7:00 p.m. nan Legliz Sent Mari",
-          "details": "Jedi 31 Desanm, 7:00 p.m. nan Legliz Sent Mari"
-        },
-        "pt": {
-          "title": "Missa da Véspera de Ano Novo em Santa Maria",
-          "summary": "Missa da Véspera de Ano Novo com comunidades hispânica e haitiana em 31 de dezembro às 19h00 em Santa Maria.",
-          "details": "Quinta-feira, 31 de dezembro, 19h00 em Santa Maria"
-        }
-      }
-    },
-    {
-      "id": "41f422e5-9a5d-40fc-be06-e8b5c79a6c76",
-      "kind": "event",
-      "publish_at": "2026-12-16T15:37:40.833513-05:00",
-      "expires_at": "2026-12-31T23:59:59-05:00",
-      "source": "https://container.parishesonline.com/bulletins/03/0218/20261220B.pdf",
-      "page": 2,
-      "translations": {
-        "en": {
-          "title": "New Year's Eve Mass Sts Peter and Paul",
-          "summary": "Mass on New Year's Eve, December 31 at 4:00 p.m. at Sts. Peter and Paul Church.",
-          "details": "Thursday, Dec 31, 4:00 p.m. at Sts. Peter and Paul Church"
-        },
-        "es": {
-          "title": "Misa de Nochevieja en Sts. Pedro y Pablo",
-          "summary": "Misa en Nochevieja, 31 de diciembre a las 4:00 p.m. en la iglesia Sts. Pedro y Pablo.",
-          "details": "Jueves, 31 de diciembre, 4:00 p.m. en la iglesia Sts. Pedro y Pablo"
-        },
-        "ht": {
-          "title": "Mès Aswè Nouvèl Ane Sts Peter and Paul",
-          "summary": "Mès Aswè Nouvèl Ane 31 desanm a 4:00 p.m. nan Legliz Sts Peter and Paul",
-          "details": "Jedi 31 Desanm, 4:00 p.m. nan Legliz Sts Peter and Paul"
-        },
-        "pt": {
-          "title": "Missa da Véspera de Ano Novo em Sts Pedro e Paulo",
-          "summary": "Missa na véspera de Ano Novo, 31 de dezembro às 16h00 na Igreja Sts. Pedro e Paulo.",
-          "details": "Quinta-feira, 31 de dezembro, 16h00 na Igreja Sts. Pedro e Paulo"
         }
       }
     },
